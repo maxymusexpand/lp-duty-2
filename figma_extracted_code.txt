@@ -1,0 +1,897 @@
+const imgRectangle10 = "https://www.figma.com/api/mcp/asset/cc534e6a-9138-44f0-ae8e-d41d8c60c495";
+const imgRectangle11 = "https://www.figma.com/api/mcp/asset/53e7d3bb-772a-4b07-a2fa-fc360e8518f3";
+const imgRectangle12 = "https://www.figma.com/api/mcp/asset/1185df70-77e1-4d7c-8ac2-a6a9b28e3db6";
+const imgRectangle13 = "https://www.figma.com/api/mcp/asset/3acd94bb-ede6-4f58-ac7e-4c9707c00772";
+const imgRectangle14 = "https://www.figma.com/api/mcp/asset/124830c8-f8db-45ae-bfae-385f9b59beac";
+const imgRectangle15 = "https://www.figma.com/api/mcp/asset/a71a3191-1260-4f25-8005-115c8bce3eb2";
+const imgRectangle16 = "https://www.figma.com/api/mcp/asset/9a70852a-0bde-4df1-9b20-5603784517de";
+const imgRectangle17 = "https://www.figma.com/api/mcp/asset/187a495e-fc71-4d37-b16b-955058414d55";
+const imgRectangle18 = "https://www.figma.com/api/mcp/asset/34b5e943-4dfa-4563-a2a4-7a10a7c7212e";
+const imgRectangle19 = "https://www.figma.com/api/mcp/asset/c96cba43-b35c-4448-b58b-d78bb0ae1fe3";
+const imgRectangle20 = "https://www.figma.com/api/mcp/asset/a55a9c35-0643-4313-8b68-525c0e78acd3";
+const imgRectangle21 = "https://www.figma.com/api/mcp/asset/b86352f8-94a3-4f21-b3fd-0525801a08fb";
+const imgRectangle22 = "https://www.figma.com/api/mcp/asset/0eb2ccbc-3629-4411-9089-dfc188356424";
+const imgRectangle23 = "https://www.figma.com/api/mcp/asset/2c37b182-6531-48db-ac82-e6b0d8ff80c3";
+
+export default function Lp() {
+  return (
+    <div className="relative size-full" data-name="LP" data-node-id="12:3">
+      <div className="absolute h-[800px] left-[639px] top-0 w-[1921px]" data-name="Dobra 01" data-node-id="12:14">
+        <div className="absolute bg-black h-[800px] left-[-639px] top-0 w-[2560px]" data-name="BG" data-node-id="12:2" />
+        <div className="absolute content-stretch flex flex-col gap-[23px] items-start left-px overflow-clip top-[64px] w-[1280px]" data-node-id="17:15">
+          <div className="content-stretch flex flex-col gap-[23px] items-start relative shrink-0 text-white w-[640px]" data-name="Título" data-node-id="12:13">
+            <div className="font-['Montserrat:Bold',sans-serif] font-bold leading-[56px] relative shrink-0 text-[50px] tracking-[-2px] whitespace-nowrap" data-node-id="12:11">
+              <p className="mb-0">{`Invista em uma franquia `}</p>
+              <p className="mb-0">{`óptica autoral, com marca `}</p>
+              <p className="mb-0">{`forte, mercado recorrente `}</p>
+              <p>e alto potencial de lucro</p>
+            </div>
+            <div className="font-['Montserrat:Light',sans-serif] font-light leading-[0] min-w-full relative shrink-0 text-[0px] text-[33px] tracking-[-0.99px] w-[min-content] whitespace-pre-wrap" data-node-id="12:12">
+              <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[42px] mb-0 text-[#b7181d]">{`Entre em um dos setores mais `}</p>
+              <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[42px] mb-0 text-[#b7181d]">estáveis do varejo brasileiro.</p>
+              <p className="mb-0">
+                <span className="leading-[57px]">{`A `}</span>
+                <span className="font-['Montserrat:Bold',sans-serif] font-bold leading-[57px]">{`DUTY `}</span>
+                <span className="leading-[57px]">{`une design exclusivo, preço `}</span>
+              </p>
+              <p className="leading-[42px] mb-0">{`justo e uma operação estruturada para `}</p>
+              <p className="mb-0">
+                <span className="leading-[42px]">quem quer empreender mesmo</span>
+                <span className="leading-[42px]">{` `}</span>
+                <span className="leading-[42px]">{`sem `}</span>
+              </p>
+              <p className="leading-[42px]">experiência no ramo óptico.</p>
+            </div>
+          </div>
+          <div className="content-stretch flex gap-[15px] h-[96px] items-center justify-center relative shrink-0 w-[586px]" data-node-id="2003:11">
+            <div className="border border-[#b7181d] border-solid content-stretch flex h-[84px] items-center justify-center px-[10px] relative rounded-[10px] shrink-0 w-[184px]" data-name="BOX 1" data-node-id="2003:7">
+              <div className="font-['Roboto_Condensed:Light',sans-serif] font-light leading-[28px] relative shrink-0 text-[28px] text-center text-white tracking-[-1.4px] whitespace-nowrap" data-node-id="2003:8">
+                <p className="mb-0">Produtos de alta</p>
+                <p>demanda</p>
+              </div>
+            </div>
+            <div className="border border-[#b7181d] border-solid content-stretch flex h-[84px] items-center justify-center px-[10px] relative rounded-[10px] shrink-0 w-[185px]" data-name="BOX 2" data-node-id="2003:20">
+              <div className="font-['Roboto_Condensed:Light',sans-serif] font-light leading-[28px] relative shrink-0 text-[28px] text-center text-white tracking-[-1.4px] whitespace-nowrap" data-node-id="2003:21">
+                <p className="mb-0">{`Estoque `}</p>
+                <p>não perecível</p>
+              </div>
+            </div>
+            <div className="border border-[#b7181d] border-solid content-stretch flex h-[84px] items-center justify-center px-[10px] relative rounded-[10px] shrink-0 w-[184px]" data-name="BOX 3" data-node-id="2003:22">
+              <div className="font-['Roboto_Condensed:Light',sans-serif] font-light leading-[28px] relative shrink-0 text-[28px] text-center text-white tracking-[-1.4px] whitespace-nowrap" data-node-id="2003:23">
+                <p className="mb-0">{`Marca `}</p>
+                <p>consolidada</p>
+              </div>
+            </div>
+          </div>
+          <div className="bg-gradient-to-r content-stretch flex from-[#b7181d] gap-[10px] h-[50px] items-center justify-center px-[10px] relative rounded-[10px] shrink-0 to-[#850206] w-[585px]" data-name="Botão" data-node-id="14:3">
+            <p className="font-['Roboto_Condensed:Light',sans-serif] font-light leading-[0px] relative shrink-0 text-[26px] text-center text-white tracking-[-0.78px]" data-node-id="14:2">
+              Solicite a apresentação completa, sem compromisso
+            </p>
+            <div className="relative shrink-0 size-[30px]" data-node-id="2003:25">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle10} />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="-translate-x-1/2 absolute bg-white content-stretch flex flex-col h-[218px] items-center left-1/2 top-[810px] w-[2560px]" data-name="Dobra 2" data-node-id="14:5">
+        <div className="content-stretch flex flex-col h-[196px] items-center justify-center py-[23px] relative shrink-0 w-[1280px]" data-node-id="14:6">
+          <div className="content-stretch flex flex-col h-[194px] items-center justify-center relative shrink-0 w-full" data-name="Título" data-node-id="14:7">
+            <div className="font-['Montserrat:Bold',sans-serif] font-bold leading-[40px] relative shrink-0 text-[#161616] text-[32px] text-center tracking-[-1.6px] whitespace-nowrap" data-node-id="14:8">
+              <p className="mb-0">{`Seja franqueado de uma rede óptica fundada no Paraná, `}</p>
+              <p className="mb-0">{`em 2017, que acaba de receber Carlos Wizard como sócio `}</p>
+              <p>e mira 1.000 unidades no Brasil nos próximos cinco anos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="-translate-x-1/2 absolute h-[1024px] left-1/2 top-[1038px] w-[1280px]" data-name="Dobra 2.5" data-node-id="18:2">
+        <div className="absolute bg-gradient-to-t from-[#97090e] h-[1024px] left-[-640px] to-[#6e0609] top-0 w-[2561px]" data-name="BG" data-node-id="190:250" />
+        <div className="absolute content-stretch flex flex-col gap-[23px] h-[1024px] items-center justify-center left-0 py-[25px] top-0 w-[1282px]" data-name="Dobra 2.5" data-node-id="65:46">
+          <div className="content-stretch flex flex-col gap-[10px] h-[155px] items-center relative shrink-0 text-center text-white w-full" data-node-id="120:41">
+            <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[40px] relative shrink-0 text-[32px] tracking-[-1.6px]" data-node-id="2003:32">
+              Por que o mercado óptico é um dos mais seguros do varejo?
+            </p>
+            <div className="font-['Montserrat:Light',sans-serif] font-light leading-[33px] relative shrink-0 text-[26px] tracking-[-1.3px] whitespace-nowrap" data-node-id="48:30">
+              <p className="mb-0">{`Muitos negócios quebram por depender de modismo, sazonalidade `}</p>
+              <p className="mb-0">{`ou produtos perecíveis. A DUTY nasce em um setor essencial, recorrente `}</p>
+              <p>e com demanda reprimida no Brasil.</p>
+            </div>
+          </div>
+          <div className="content-stretch flex h-[556px] items-center justify-between relative shrink-0 w-[804px]" data-node-id="2013:39">
+            <div className="relative shrink-0 size-[554px]" data-node-id="2013:34">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle11} />
+            </div>
+          </div>
+          <div className="content-stretch flex h-[67px] items-center justify-center relative shrink-0 w-full" data-node-id="2028:42">
+            <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[40px] relative shrink-0 text-[32px] text-center text-white tracking-[-1.6px]" data-node-id="2028:43">
+              Você não depende de “tendências”.
+              <br aria-hidden="true" />
+              Você atua em um mercado que cresce todos os anos.
+            </p>
+          </div>
+          <div className="bg-gradient-to-r content-stretch flex from-[#3550d0] gap-[10px] h-[50px] items-center justify-center px-[10px] relative rounded-[10px] shrink-0 to-[#2c069e] w-[585px]" data-name="Botão" data-node-id="2028:44">
+            <p className="font-['Roboto_Condensed:Bold',sans-serif] font-bold leading-[0] relative shrink-0 text-[26px] text-center text-white tracking-[-0.78px]" data-node-id="2028:45">
+              <span className="font-['Roboto_Condensed:Light',sans-serif] font-light leading-[0px]">Quero entender o modelo</span>
+              <span className="leading-[0px]">{` DUTY`}</span>
+            </p>
+            <div className="relative shrink-0 size-[30px]" data-node-id="2028:46">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle10} />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="-translate-x-1/2 absolute bg-gradient-to-t content-stretch flex from-[#354fcf] h-[800px] items-start left-1/2 to-[#2c069e] top-[2082px] w-[2560px]" data-name="Dobra 3" data-node-id="2032:48">
+        <div className="content-stretch flex flex-col h-[800px] items-center relative shrink-0 w-[2561px]" data-node-id="2051:101">
+          <div className="content-stretch flex flex-col gap-[23px] h-[800px] items-center justify-center py-[25px] relative shrink-0 w-[1282px]" data-name="Dobra 3" data-node-id="2032:50">
+            <div className="content-stretch flex h-[610px] items-center justify-center relative shrink-0 w-[1278px]" data-node-id="2035:4">
+              <div className="content-stretch flex flex-col gap-[31px] h-[569px] items-start relative shrink-0 w-[637px]" data-node-id="2032:51">
+                <div className="font-['Montserrat:Bold',sans-serif] font-bold leading-[40px] relative shrink-0 text-[32px] text-white tracking-[-1.6px] whitespace-nowrap" data-node-id="2032:52">
+                  <p className="mb-0">{`Um negócio que chamou a atenção `}</p>
+                  <p>do maior nome do franchising</p>
+                </div>
+                <div className="font-['Montserrat:Light',sans-serif] font-light leading-[0] relative shrink-0 text-[26px] text-white tracking-[-1.3px] whitespace-nowrap" data-node-id="2032:53">
+                  <p className="mb-0">
+                    <span className="font-['Montserrat:Bold',sans-serif] font-bold leading-[33px] text-[#b7181d]">A DUTY não é apenas mais uma ótica.</span>
+                    <span className="leading-[33px]">
+                      <br aria-hidden="true" />
+                    </span>
+                    <span className="leading-[43px]">{`É uma marca que atraiu `}</span>
+                    <span className="font-['Montserrat:Bold',sans-serif] font-bold leading-[43px]">Carlos Wizard</span>
+                    <span className="leading-[43px]">{`, referência `}</span>
+                  </p>
+                  <p className="leading-[33px]">absoluta em franquias no Brasil, como sócio investidor.</p>
+                </div>
+                <div className="content-stretch flex flex-col gap-[22px] items-start relative shrink-0" data-node-id="2040:23">
+                  <div className="content-stretch flex gap-[5px] items-center relative shrink-0" data-node-id="2040:10">
+                    <div className="relative shrink-0 size-[27px]" data-node-id="2040:9">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                    </div>
+                    <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[33px] relative shrink-0 text-[26px] text-white tracking-[-1.3px]" data-node-id="2037:7">
+                      Fundada em 2017, em Londrina (PR)
+                    </p>
+                  </div>
+                  <div className="content-stretch flex gap-[5px] items-center relative shrink-0" data-node-id="2040:11">
+                    <div className="relative shrink-0 size-[27px]" data-node-id="2040:12">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                    </div>
+                    <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[33px] relative shrink-0 text-[26px] text-white tracking-[-1.3px]" data-node-id="2040:13">
+                      Cinco lojas próprias no Paraná
+                    </p>
+                  </div>
+                  <div className="content-stretch flex gap-[5px] items-start relative shrink-0" data-node-id="2040:14">
+                    <div className="relative shrink-0 size-[27px]" data-node-id="2040:15">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                    </div>
+                    <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[26px] relative shrink-0 text-[26px] text-white tracking-[-2.08px]" data-node-id="2040:16">
+                      Entrada de Carlos Wizard como sócio pessoa física
+                    </p>
+                  </div>
+                  <div className="content-stretch flex gap-[5px] items-center relative shrink-0" data-node-id="2040:17">
+                    <div className="relative shrink-0 size-[27px]" data-node-id="2040:18">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                    </div>
+                    <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[33px] relative shrink-0 text-[26px] text-white tracking-[-2.08px]" data-node-id="2040:19">
+                      Plano de expansão para 1.000 unidades em 5 anos
+                    </p>
+                  </div>
+                </div>
+                <div className="font-['Montserrat:Light',sans-serif] font-['Montserrat:Light_Italic',sans-serif] font-light italic leading-[0] relative shrink-0 text-[26px] text-white tracking-[-1.3px] whitespace-nowrap" data-node-id="2040:24">
+                  <p className="leading-[30px] mb-0">{`“Durante a minha trajetória, conheci muitos negócios. `}</p>
+                  <p className="leading-[33px] mb-0">{`Mas poucos com tanta alma, propósito e potencial `}</p>
+                  <p className="leading-[33px]">quanto a DUTY.” — Carlos Wizard</p>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col h-[559px] items-center relative shrink-0 w-[640px]" data-node-id="2032:54">
+                <div className="h-[559px] relative rounded-[20px] shrink-0 w-[491px]" data-node-id="2032:55">
+                  <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[20px]">
+                    <img alt="" className="absolute h-[120.31%] left-[-58.28%] max-w-none top-[-20.33%] w-[206.27%]" src={imgRectangle13} />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex items-center relative shrink-0" data-node-id="2035:5">
+              <div className="bg-gradient-to-r content-stretch flex from-[#3550d0] gap-[10px] h-[50px] items-center justify-center px-[10px] relative rounded-[10px] shrink-0 to-[#2c069e] w-[585px]" data-name="Botão" data-node-id="2032:58">
+                <p className="font-['Roboto_Condensed:Light',sans-serif] font-light leading-[0px] relative shrink-0 text-[26px] text-center text-white tracking-[-0.78px]" data-node-id="2032:59">
+                  Solicite a apresentação completa, sem compromisso
+                </p>
+                <div className="relative shrink-0 size-[30px]" data-node-id="2032:60">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle10} />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="-translate-x-1/2 absolute bg-black content-stretch flex flex-col h-[800px] items-center justify-center left-[calc(50%+0.5px)] px-[2px] top-[2882px] w-[2561px]" data-name="Dobra 4" data-node-id="2040:26">
+        <div className="content-stretch flex flex-col gap-[43px] h-[800px] items-center justify-center py-[25px] relative shrink-0 w-[1278px]" data-node-id="2040:29">
+          <div className="content-stretch flex flex-col h-[71px] items-center justify-center relative shrink-0 text-center text-white w-[1278px]" data-node-id="2040:30">
+            <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[40px] relative shrink-0 text-[32px] tracking-[-1.6px]" data-node-id="2040:31">
+              Como funciona a franquia DUTY na prática
+            </p>
+            <p className="font-['Montserrat:Light',sans-serif] font-light leading-[43px] relative shrink-0 text-[26px] tracking-[-1.3px]" data-node-id="2040:32">
+              É um modelo de varejo óptico moderno, autoral e replicável:
+            </p>
+          </div>
+          <div className="content-stretch flex gap-[20px] items-start relative shrink-0 w-[1278px]" data-node-id="2040:63">
+            <div className="bg-white content-stretch flex flex-col gap-[44.685px] h-[357.483px] items-start overflow-clip px-[23.832px] py-[29.79px] relative rounded-[14.895px] shrink-0 w-[303.86px]" data-node-id="2040:53">
+              <div className="relative shrink-0 size-[69.348px]" data-node-id="2040:54">
+                <img alt="" className="absolute block max-w-none size-full" height="69.348" src={imgRectangle14} width="69.348" />
+              </div>
+              <div className="font-['Montserrat:Light',sans-serif] font-light h-[167.301px] leading-[0] relative shrink-0 text-[0px] text-black tracking-[-1.1269px] w-full whitespace-pre-wrap" data-node-id="2040:56">
+                <p className="mb-0">
+                  <span className="font-['Montserrat:Bold',sans-serif] font-bold leading-[28.606px] text-[24.272px] text-black">Loja física com identidade própria</span>
+                  <span className="leading-[28.606px] text-[22.538px] text-white">
+                    <br aria-hidden="true" />
+                  </span>
+                  <span className="leading-[37.274px] text-[22.538px] text-white">{`É uma marca que `}</span>
+                  <span className="leading-[24.272px] text-[22.538px]">{`Ambiente jovem, moderno, sensorial `}</span>
+                </p>
+                <p className="leading-[24.272px] text-[22.538px]">e acolhedor.</p>
+              </div>
+            </div>
+            <div className="bg-white content-stretch flex flex-col gap-[32px] h-[357.483px] items-start overflow-clip px-[23.832px] py-[29.79px] relative rounded-[14.895px] shrink-0 w-[304.853px]" data-node-id="2040:57">
+              <div className="h-[80px] relative shrink-0 w-[76px]" data-node-id="2040:58">
+                <img alt="" className="absolute block max-w-none size-full" height="80" src={imgRectangle15} width="76" />
+              </div>
+              <div className="font-['Montserrat:Light',sans-serif] font-light h-[192.643px] leading-[0] relative shrink-0 text-[0px] text-black tracking-[-1.1269px] w-full whitespace-pre-wrap" data-node-id="2040:59">
+                <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[28.606px] mb-0 text-[24.272px]">{`Produtos `}</p>
+                <p>
+                  <span className="font-['Montserrat:Bold',sans-serif] font-bold leading-[28.606px] text-[24.272px] text-black">exclusivos</span>
+                  <span className="leading-[28.606px] text-[22.538px] text-white">
+                    <br aria-hidden="true" />
+                  </span>
+                  <span className="leading-[37.274px] text-[22.538px] text-white">{`É uma marca que `}</span>
+                  <span className="leading-[24.272px] text-[22.538px]">Armações autorais DUTY e linha própria de lentes de alta performance.</span>
+                </p>
+              </div>
+            </div>
+            <div className="bg-white content-stretch flex flex-col gap-[44.685px] h-[357.483px] items-start overflow-clip px-[23.832px] py-[29.79px] relative rounded-[14.895px] shrink-0 w-[304.853px]" data-node-id="2043:67">
+              <div className="relative shrink-0 size-[69.348px]" data-node-id="2043:68">
+                <img alt="" className="absolute block max-w-none size-full" height="69.348" src={imgRectangle16} width="69.348" />
+              </div>
+              <div className="font-['Montserrat:Light',sans-serif] font-light h-[192.643px] leading-[0] relative shrink-0 text-[0px] text-black tracking-[-1.1269px] w-full whitespace-pre-wrap" data-node-id="2043:69">
+                <p className="mb-0">
+                  <span className="font-['Montserrat:Bold',sans-serif] font-bold leading-[28.606px] text-[24.272px] text-black">Atendimento técnico e descomplicado</span>
+                  <span className="leading-[28.606px] text-[22.538px] text-white">
+                    <br aria-hidden="true" />
+                  </span>
+                  <span className="leading-[37.274px] text-[22.538px] text-white">{`É uma marca que `}</span>
+                  <span className="leading-[24.272px] text-[22.538px]">{`Experiência focada `}</span>
+                </p>
+                <p className="leading-[24.272px] mb-0 text-[22.538px]">{`em confiança, estilo `}</p>
+                <p className="leading-[24.272px] text-[22.538px]">e saúde visual.</p>
+              </div>
+            </div>
+            <div className="bg-white content-stretch flex flex-col gap-[44.685px] h-[357.483px] items-start overflow-clip px-[23.832px] py-[29.79px] relative rounded-[14.895px] shrink-0 w-[304.853px]" data-node-id="2043:70">
+              <div className="relative shrink-0 size-[69.348px]" data-node-id="2043:71">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle17} />
+              </div>
+              <div className="font-['Montserrat:Light',sans-serif] font-light h-[192.643px] leading-[0] relative shrink-0 text-[0px] text-black tracking-[-1.1269px] w-full whitespace-pre-wrap" data-node-id="2043:72">
+                <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[28.606px] mb-0 text-[24.272px]">{`Margem `}</p>
+                <p>
+                  <span className="font-['Montserrat:Bold',sans-serif] font-bold leading-[28.606px] text-[24.272px] text-black">elevada</span>
+                  <span className="leading-[28.606px] text-[22.538px] text-white">
+                    <br aria-hidden="true" />
+                  </span>
+                  <span className="leading-[37.274px] text-[22.538px] text-white">{`É uma marca que `}</span>
+                  <span className="leading-[24.272px] text-[22.538px]">Markup de até 900% em produtos e lucro líquido acima de 20%.</span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="font-['Montserrat:Bold',sans-serif] font-bold leading-[40px] relative shrink-0 text-[#b7181d] text-[32px] text-center tracking-[-1.6px] whitespace-nowrap" data-node-id="2043:73">
+            <p className="mb-0">{`Simples de operar, forte em marca `}</p>
+            <p>e orientado a resultado.</p>
+          </div>
+          <div className="content-stretch flex items-start justify-center relative shrink-0" data-node-id="2040:49">
+            <div className="bg-gradient-to-r content-stretch flex from-[#b6181d] gap-[10px] h-[50px] items-center justify-center px-[10px] relative rounded-[10px] shrink-0 to-[#850206] w-[458px]" data-name="Botão" data-node-id="2040:50">
+              <p className="font-['Roboto_Condensed:Light',sans-serif] font-light leading-[0px] relative shrink-0 text-[26px] text-center text-white tracking-[-0.78px]" data-node-id="2040:51">
+                Saiba mais sobre o modelo de franquia
+              </p>
+              <div className="relative shrink-0 size-[30px]" data-node-id="2040:52">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle10} />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="-translate-x-1/2 absolute bg-white content-stretch flex flex-col h-[800px] items-center justify-center left-[calc(50%+0.5px)] px-[2px] top-[3682px] w-[2561px]" data-name="Dobra 5" data-node-id="2051:78">
+        <div className="content-stretch flex flex-col h-[800px] items-center relative shrink-0 w-[2561px]" data-node-id="2054:129">
+          <div className="content-stretch flex h-[800px] items-center justify-end relative shrink-0 w-[1278px]" data-node-id="2054:131">
+            <div className="content-stretch flex flex-col gap-[23px] h-[800px] items-start justify-center relative shrink-0 w-[637px]" data-node-id="2054:132">
+              <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[40px] relative shrink-0 text-[#080406] text-[32px] tracking-[-1.6px]" data-node-id="2054:133">
+                Por que investir na DUTY?
+              </p>
+              <div className="font-['Montserrat:Light',sans-serif] font-light leading-[0] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px] whitespace-nowrap" data-node-id="2054:134">
+                <p className="mb-0">
+                  <span className="font-['Montserrat:Bold',sans-serif] font-bold leading-[33px] text-[#b7181d]">Não é só abrir uma ótica.</span>
+                  <span className="leading-[33px]">
+                    <br aria-hidden="true" />
+                  </span>
+                  <span className="leading-[43px]">{`É entrar em um mercado bilionário com uma `}</span>
+                </p>
+                <p className="leading-[43px]">marca diferenciada.</p>
+              </div>
+              <div className="content-stretch flex flex-col gap-[22px] items-start relative shrink-0" data-node-id="2054:135">
+                <div className="content-stretch flex flex-col gap-[5px] items-start justify-center relative shrink-0" data-node-id="2054:136">
+                  <div className="content-stretch flex gap-[5px] items-center relative shrink-0" data-node-id="2054:157">
+                    <div className="relative shrink-0 size-[27px]" data-node-id="2054:137">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                    </div>
+                    <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[33px] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px]" data-node-id="2054:138">
+                      Lucro líquido acima de 20%
+                    </p>
+                  </div>
+                  <p className="font-['Montserrat:Light',sans-serif] font-light leading-[33px] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px]" data-node-id="2054:156">
+                    Um dos maiores do setor óptico.
+                  </p>
+                </div>
+                <div className="content-stretch flex flex-col gap-[5px] items-start justify-center relative shrink-0" data-node-id="2054:158">
+                  <div className="content-stretch flex gap-[5px] items-center relative shrink-0" data-node-id="2054:159">
+                    <div className="relative shrink-0 size-[27px]" data-node-id="2054:160">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                    </div>
+                    <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[33px] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px]" data-node-id="2054:161">
+                      Markup de até 900%
+                    </p>
+                  </div>
+                  <p className="font-['Montserrat:Light',sans-serif] font-light leading-[33px] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px]" data-node-id="2054:162">
+                    Transforme baixo custo em alto retorno.
+                  </p>
+                </div>
+                <div className="content-stretch flex flex-col gap-[5px] items-start justify-center relative shrink-0" data-node-id="2054:163">
+                  <div className="content-stretch flex gap-[5px] items-center relative shrink-0" data-node-id="2054:164">
+                    <div className="relative shrink-0 size-[27px]" data-node-id="2054:165">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                    </div>
+                    <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[33px] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px]" data-node-id="2054:166">
+                      Produto autoral e exclusivo
+                    </p>
+                  </div>
+                  <div className="font-['Montserrat:Light',sans-serif] font-light leading-[33px] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px] whitespace-nowrap" data-node-id="2054:167">
+                    <p className="mb-0">{`Design próprio, identidade forte e menos `}</p>
+                    <p>concorrência direta.</p>
+                  </div>
+                </div>
+                <div className="content-stretch flex flex-col gap-[5px] items-start justify-center relative shrink-0" data-node-id="2054:168">
+                  <div className="content-stretch flex gap-[5px] items-center relative shrink-0" data-node-id="2054:169">
+                    <div className="relative shrink-0 size-[27px]" data-node-id="2054:170">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                    </div>
+                    <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[33px] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px]" data-node-id="2054:171">
+                      Marca jovem, ousada e moderna
+                    </p>
+                  </div>
+                  <p className="font-['Montserrat:Light',sans-serif] font-light leading-[33px] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px]" data-node-id="2054:172">
+                    Conecta com o consumidor atual.
+                  </p>
+                </div>
+                <div className="content-stretch flex flex-col gap-[5px] items-start justify-center relative shrink-0" data-node-id="2054:173">
+                  <div className="content-stretch flex gap-[5px] items-center relative shrink-0" data-node-id="2054:174">
+                    <div className="relative shrink-0 size-[27px]" data-node-id="2054:175">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                    </div>
+                    <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[33px] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px]" data-node-id="2054:176">
+                      Retorno estimado em 15 meses
+                    </p>
+                  </div>
+                  <p className="font-['Montserrat:Light',sans-serif] font-light leading-[33px] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px]" data-node-id="2054:177">
+                    Modelo com previsibilidade financeira.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="-translate-x-1/2 absolute bg-white content-stretch flex flex-col h-[1024px] items-center left-[calc(50%+0.5px)] py-[23px] top-[4502px] w-[2561px]" data-name="Dobra 6" data-node-id="2058:178">
+        <div className="content-stretch flex flex-col h-[80px] items-center relative shrink-0 w-[2561px]" data-node-id="2058:179">
+          <div className="font-['Montserrat:Bold',sans-serif] font-bold leading-[40px] relative shrink-0 text-[#080406] text-[32px] text-center tracking-[-1.6px] whitespace-nowrap" data-node-id="2058:273">
+            <p className="mb-0">{`Um mercado grande, estável `}</p>
+            <p>e com demanda reprimida</p>
+          </div>
+          <div className="content-stretch flex flex-col h-[787px] items-center justify-between pb-[13px] relative shrink-0" data-node-id="2061:327">
+            <div className="content-stretch flex h-[400px] items-start justify-center mb-[-13px] relative shrink-0 w-[1278px]" data-node-id="2058:180">
+              <div className="content-stretch flex flex-col h-[400px] items-start justify-center px-[25px] py-[65px] relative shrink-0 w-[638px]" data-node-id="2058:181">
+                <div className="h-[280px] relative rounded-[20px] shrink-0 w-[546px]" data-node-id="2058:240">
+                  <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[20px]">
+                    <img alt="" className="absolute h-[152.05%] left-[-16.99%] max-w-none top-[-41.04%] w-[117.01%]" src={imgRectangle18} />
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col gap-[20px] h-[307px] items-start px-[20px] py-[38px] relative shrink-0 w-[637px]" data-node-id="2058:211">
+                <div className="font-['Montserrat:Bold',sans-serif] font-bold leading-[40px] relative shrink-0 text-[#080406] text-[32px] tracking-[-1.6px] whitespace-nowrap" data-node-id="2058:212">
+                  <p className="mb-0 tracking-[-1.28px]">{`O mercado óptico brasileiro movimenta `}</p>
+                  <p>mais de R$ 30 bilhões por ano.</p>
+                </div>
+                <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[33px] relative shrink-0 text-[#b7181d] text-[26px] tracking-[-1.3px]" data-node-id="2058:213">
+                  Segundo a Abióptica:
+                </p>
+                <div className="content-stretch flex flex-col gap-[40px] items-start relative shrink-0" data-node-id="2058:292">
+                  <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="2058:214">
+                    <div className="content-stretch flex flex-col items-start justify-center relative shrink-0" data-node-id="2058:215">
+                      <div className="content-stretch flex gap-[5px] h-[27px] items-center relative shrink-0" data-node-id="2058:216">
+                        <div className="relative shrink-0 size-[27px]" data-node-id="2058:217">
+                          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                        </div>
+                        <div className="font-['Montserrat:Bold',sans-serif] font-bold h-[24px] leading-[26px] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px] w-[480px] whitespace-pre-wrap" data-node-id="2058:218">
+                          <p className="mb-0">{`105 milhões de brasileiros têm alguma `}</p>
+                          <p>síndrome ocular</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col gap-[18px] items-start relative shrink-0" data-node-id="2058:293">
+                    <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="2058:275">
+                      <div className="content-stretch flex flex-col items-start justify-center relative shrink-0" data-node-id="2058:276">
+                        <div className="content-stretch flex gap-[5px] h-[27px] items-center relative shrink-0" data-node-id="2058:277">
+                          <div className="relative shrink-0 size-[27px]" data-node-id="2058:278">
+                            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                          </div>
+                          <p className="font-['Montserrat:Bold',sans-serif] font-bold h-[24px] leading-[26px] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px] w-[480px] whitespace-pre-wrap" data-node-id="2058:279">
+                            Apenas 36 milhões utilizam óculos
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="2058:287">
+                      <div className="content-stretch flex flex-col items-start justify-center relative shrink-0" data-node-id="2058:288">
+                        <div className="content-stretch flex gap-[5px] h-[27px] items-center relative shrink-0" data-node-id="2058:289">
+                          <div className="relative shrink-0 size-[27px]" data-node-id="2058:290">
+                            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                          </div>
+                          <p className="font-['Montserrat:Bold',sans-serif] font-bold h-[24px] leading-[26px] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px] w-[480px] whitespace-pre-wrap" data-node-id="2058:291">
+                            68% da população precisa de lentes de correção
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex h-[400px] items-start justify-center mb-[-13px] relative shrink-0 w-[1278px]" data-node-id="2058:297">
+              <div className="content-stretch flex flex-col gap-[20px] h-[400px] items-start px-[20px] py-[38px] relative shrink-0 w-[637px]" data-node-id="2058:300">
+                <div className="font-['Montserrat:Bold',sans-serif] font-bold leading-[40px] relative shrink-0 text-[#080406] text-[32px] tracking-[-1.6px] whitespace-nowrap" data-node-id="2058:301">
+                  <p className="mb-0">{`Isso significa demanda crescente `}</p>
+                  <p>e contínua para produtos ópticos.</p>
+                </div>
+                <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[33px] relative shrink-0 text-[#b7181d] text-[26px] tracking-[-1.3px]" data-node-id="2058:302">
+                  Indicadores divulgados pela DUTY:
+                </p>
+                <div className="content-stretch flex flex-col gap-[40px] items-start relative shrink-0" data-node-id="2058:303">
+                  <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="2058:304">
+                    <div className="content-stretch flex flex-col items-start justify-center relative shrink-0" data-node-id="2058:305">
+                      <div className="content-stretch flex gap-[5px] h-[27px] items-center relative shrink-0" data-node-id="2058:306">
+                        <div className="relative shrink-0 size-[27px]" data-node-id="2058:307">
+                          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                        </div>
+                        <div className="font-['Montserrat:Bold',sans-serif] font-bold h-[24px] leading-[26px] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px] w-[480px] whitespace-pre-wrap" data-node-id="2058:308">
+                          <p className="mb-0">{`Faturamento potencial anual: `}</p>
+                          <p>até R$ 1,5 milhão por loja</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col gap-[18px] items-start relative shrink-0" data-node-id="2058:309">
+                    <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="2058:310">
+                      <div className="content-stretch flex flex-col items-start justify-center relative shrink-0" data-node-id="2058:311">
+                        <div className="content-stretch flex gap-[5px] h-[27px] items-center relative shrink-0" data-node-id="2058:312">
+                          <div className="relative shrink-0 size-[27px]" data-node-id="2058:313">
+                            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                          </div>
+                          <p className="font-['Montserrat:Bold',sans-serif] font-bold h-[24px] leading-[26px] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px] w-[480px] whitespace-pre-wrap" data-node-id="2058:314">
+                            Lucro líquido acima de 20%
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="2058:315">
+                      <div className="content-stretch flex flex-col items-start justify-center relative shrink-0" data-node-id="2058:316">
+                        <div className="content-stretch flex gap-[5px] h-[27px] items-center relative shrink-0" data-node-id="2058:317">
+                          <div className="relative shrink-0 size-[27px]" data-node-id="2058:318">
+                            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                          </div>
+                          <p className="font-['Montserrat:Bold',sans-serif] font-bold h-[24px] leading-[26px] relative shrink-0 text-[#080406] text-[26px] tracking-[-1.3px] w-[480px] whitespace-pre-wrap" data-node-id="2058:319">
+                            Retorno médio: 15 meses
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col h-[400px] items-end justify-center px-[70px] py-[65px] relative shrink-0 w-[638px]" data-node-id="2058:298">
+                <div className="h-[285px] relative shrink-0 w-[546px]" data-node-id="2058:299">
+                  <img alt="" className="absolute block max-w-none size-full" height="285" src={imgRectangle19} width="546" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="bg-gradient-to-r content-stretch flex from-[#b6181d] gap-[10px] h-[50px] items-center justify-center px-[10px] relative rounded-[10px] shrink-0 to-[#850206] w-[391px]" data-name="Botão" data-node-id="2061:324">
+            <p className="font-['Roboto_Condensed:Light',sans-serif] font-light leading-[0px] relative shrink-0 text-[26px] text-center text-white tracking-[-0.78px]" data-node-id="2061:325">
+              Entenda os números do negócio
+            </p>
+            <div className="relative shrink-0 size-[30px]" data-node-id="2061:326">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle10} />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="-translate-x-1/2 absolute bg-[#050004] content-stretch flex flex-col h-[800px] items-center left-[calc(50%+0.5px)] top-[5526px] w-[2561px]" data-name="Dobra 7" data-node-id="2076:2">
+        <div className="content-stretch flex flex-col h-[800px] items-center relative shrink-0 w-[2561px]" data-node-id="2076:3">
+          <div className="content-stretch flex flex-col h-[800px] items-center justify-between relative shrink-0" data-node-id="2076:5">
+            <div className="content-stretch flex h-[800px] items-center justify-center relative shrink-0 w-[1278px]" data-node-id="2076:6">
+              <div className="content-stretch flex flex-col h-[800px] items-center justify-center px-[25px] py-[65px] relative shrink-0 w-[638px]" data-node-id="2076:7">
+                <div className="h-[620px] relative rounded-[20px] shrink-0 w-[546px]" data-node-id="2076:8">
+                  <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[20px]">
+                    <img alt="" className="absolute h-[100.07%] left-[-37.17%] max-w-none top-0 w-[170.62%]" src={imgRectangle20} />
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col gap-[145px] h-[800px] items-start justify-center px-[20px] py-[38px] relative shrink-0 w-[637px]" data-node-id="2076:9">
+                <div className="content-stretch flex flex-col gap-[30px] items-start relative shrink-0 w-full" data-node-id="2076:74">
+                  <div className="content-stretch flex flex-col h-[98px] items-start relative shrink-0 text-white w-full" data-node-id="2076:59">
+                    <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[40px] relative shrink-0 text-[32px] text-center tracking-[-1.6px]" data-node-id="2076:60">
+                      Você não abre uma loja sozinho
+                    </p>
+                    <div className="font-['Montserrat:Light',sans-serif] font-light leading-[32px] relative shrink-0 text-[26px] tracking-[-1.3px] whitespace-nowrap" data-node-id="2076:61">
+                      <p className="mb-0">{`Ao se tornar franqueado DUTY, você entra `}</p>
+                      <p>em uma rede estruturada, com:</p>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col gap-[40px] h-[176px] items-start relative shrink-0" data-node-id="2076:12">
+                    <div className="content-stretch flex flex-col h-[176px] items-start relative shrink-0" data-node-id="2076:13">
+                      <div className="content-stretch flex flex-col gap-[15px] items-start justify-center relative shrink-0" data-node-id="2076:14">
+                        <div className="content-stretch flex gap-[5px] h-[27px] items-center relative shrink-0" data-node-id="2076:15">
+                          <div className="relative shrink-0 size-[27px]" data-node-id="2076:16">
+                            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                          </div>
+                          <p className="font-['Montserrat:Bold',sans-serif] font-bold h-[24px] leading-[26px] relative shrink-0 text-[26px] text-white tracking-[-1.3px] w-[480px] whitespace-pre-wrap" data-node-id="2076:17">
+                            Suporte completo na implantação
+                          </p>
+                        </div>
+                        <div className="content-stretch flex gap-[5px] h-[27px] items-center relative shrink-0" data-node-id="2076:65">
+                          <div className="relative shrink-0 size-[27px]" data-node-id="2076:66">
+                            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                          </div>
+                          <p className="font-['Montserrat:Bold',sans-serif] font-bold h-[24px] leading-[26px] relative shrink-0 text-[26px] text-white tracking-[-1.3px] w-[480px] whitespace-pre-wrap" data-node-id="2076:67">
+                            Padronização de marca e operação
+                          </p>
+                        </div>
+                        <div className="content-stretch flex gap-[5px] h-[27px] items-center relative shrink-0" data-node-id="2076:68">
+                          <div className="relative shrink-0 size-[27px]" data-node-id="2076:69">
+                            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                          </div>
+                          <p className="font-['Montserrat:Bold',sans-serif] font-bold h-[24px] leading-[26px] relative shrink-0 text-[26px] text-white tracking-[-1.3px] w-[480px] whitespace-pre-wrap" data-node-id="2076:70">
+                            Curadoria de produtos exclusivos
+                          </p>
+                        </div>
+                        <div className="content-stretch flex gap-[5px] h-[27px] items-center relative shrink-0" data-node-id="2076:71">
+                          <div className="relative shrink-0 size-[27px]" data-node-id="2076:72">
+                            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                          </div>
+                          <p className="font-['Montserrat:Bold',sans-serif] font-bold h-[24px] leading-[26px] relative shrink-0 text-[26px] text-white tracking-[-1.3px] w-[480px] whitespace-pre-wrap" data-node-id="2076:73">
+                            Posicionamento claro e diferenciado no mercado
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="content-stretch flex flex-col h-[57px] items-start relative shrink-0 w-full" data-node-id="2076:75">
+                      <div className="font-['Montserrat:Light',sans-serif] font-light leading-[0] relative shrink-0 text-[26px] text-white tracking-[-1.3px] whitespace-nowrap" data-node-id="2076:77">
+                        <p className="mb-0">
+                          <span className="leading-[32px]">{`Aqui, você compra um `}</span>
+                          <span className="font-['Montserrat:Bold',sans-serif] font-bold leading-[32px]">{`sistema de negócio, `}</span>
+                        </p>
+                        <p className="leading-[32px]">não apenas uma marca.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="bg-gradient-to-r content-stretch flex from-[#b6181d] gap-[10px] h-[50px] items-center justify-center px-[10px] relative rounded-[10px] shrink-0 to-[#850206] w-[336px]" data-name="Botão" data-node-id="2076:52">
+                  <p className="font-['Roboto_Condensed:Light',sans-serif] font-light leading-[0px] relative shrink-0 text-[26px] text-center text-white tracking-[-0.78px]" data-node-id="2076:53">
+                    Saiba mais sobre o modelo
+                  </p>
+                  <div className="relative shrink-0 size-[30px]" data-node-id="2076:54">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle10} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="-translate-x-1/2 absolute bg-[#050004] content-stretch flex flex-col h-[800px] items-center justify-center left-[calc(50%+0.5px)] top-[6326px] w-[2561px]" data-name="Dobra 8" data-node-id="2076:79">
+        <div className="content-stretch flex flex-col gap-[30px] h-[800px] items-center justify-center relative shrink-0 w-[2561px]" data-node-id="2076:80">
+          <div className="content-stretch flex flex-col h-[71px] items-center justify-center relative shrink-0 text-center text-white w-[1278px]" data-node-id="2076:114">
+            <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[40px] relative shrink-0 text-[32px] tracking-[-1.6px]" data-node-id="2076:115">
+              Um modelo autoral, difícil de copiar
+            </p>
+            <p className="font-['Montserrat:Light',sans-serif] font-light leading-[43px] relative shrink-0 text-[26px] tracking-[-1.3px]" data-node-id="2076:116">
+              A DUTY se diferencia por um ecossistema próprio:
+            </p>
+          </div>
+          <div className="content-stretch flex gap-[58px] items-start justify-center relative shrink-0 w-[1278px]" data-node-id="2076:128">
+            <div className="bg-white content-stretch flex flex-col gap-[44.685px] h-[357.483px] items-start overflow-clip px-[23.832px] py-[29.79px] relative rounded-[14.895px] shrink-0 w-[303.86px]" data-node-id="2076:129">
+              <div className="relative shrink-0 size-[69.348px]" data-node-id="2076:130">
+                <img alt="" className="absolute block max-w-none size-full" height="69.348" src={imgRectangle14} width="69.348" />
+              </div>
+              <div className="font-['Montserrat:Light',sans-serif] font-light h-[167.301px] leading-[0] relative shrink-0 text-[0px] text-black tracking-[-1.1269px] w-full whitespace-pre-wrap" data-node-id="2076:131">
+                <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[28.606px] mb-0 text-[24.272px]">{`Armações `}</p>
+                <p className="mb-0">
+                  <span className="font-['Montserrat:Bold',sans-serif] font-bold leading-[28.606px] text-[24.272px] text-black">autorais DUTY</span>
+                  <span className="leading-[28.606px] text-[22.538px] text-white">
+                    <br aria-hidden="true" />
+                  </span>
+                  <span className="leading-[37.274px] text-[22.538px] text-white">{`É uma marca que `}</span>
+                  <span className="leading-[24.272px] text-[22.538px]">{`Design exclusivo, `}</span>
+                </p>
+                <p className="leading-[24.272px] text-[22.538px]">criado pela própria marca.</p>
+              </div>
+            </div>
+            <div className="bg-white content-stretch flex flex-col gap-[32px] h-[357.483px] items-start overflow-clip px-[23.832px] py-[29.79px] relative rounded-[14.895px] shrink-0 w-[304.853px]" data-node-id="2076:132">
+              <div className="h-[80px] relative shrink-0 w-[76px]" data-node-id="2076:133">
+                <img alt="" className="absolute block max-w-none size-full" height="80" src={imgRectangle15} width="76" />
+              </div>
+              <div className="font-['Montserrat:Light',sans-serif] font-light h-[192.643px] leading-[0] relative shrink-0 text-[0px] text-black tracking-[-1.1269px] w-full whitespace-pre-wrap" data-node-id="2076:134">
+                <p className="mb-0">
+                  <span className="font-['Montserrat:Bold',sans-serif] font-bold leading-[28.606px] text-[24.272px] text-black">DUTY Lens</span>
+                  <span className="leading-[28.606px] text-[22.538px] text-white">
+                    <br aria-hidden="true" />
+                  </span>
+                  <span className="leading-[37.274px] text-[22.538px] text-white">{`É uma marca que `}</span>
+                  <span className="leading-[24.272px] text-[22.538px]">&nbsp;</span>
+                </p>
+                <p className="text-[22.538px]">
+                  <span className="leading-[49px]">{`Linha própria de lentes, `}</span>
+                  <span className="leading-[24.272px]">com tecnologia americana e fabricação nacional.</span>
+                </p>
+              </div>
+            </div>
+            <div className="bg-white content-stretch flex flex-col gap-[44.685px] h-[357.483px] items-start overflow-clip px-[23.832px] py-[29.79px] relative rounded-[14.895px] shrink-0 w-[304.853px]" data-node-id="2076:135">
+              <div className="relative shrink-0 size-[69.348px]" data-node-id="2076:136">
+                <img alt="" className="absolute block max-w-none size-full" height="69.348" src={imgRectangle21} width="69.348" />
+              </div>
+              <div className="font-['Montserrat:Light',sans-serif] font-light h-[192.643px] leading-[0] relative shrink-0 text-[0px] text-black tracking-[-1.1269px] w-full whitespace-pre-wrap" data-node-id="2076:137">
+                <p className="mb-0">
+                  <span className="font-['Montserrat:Bold',sans-serif] font-bold leading-[28.606px] text-[24.272px] text-black">Produtos de alta performance</span>
+                  <span className="leading-[28.606px] text-[22.538px] text-white">
+                    <br aria-hidden="true" />
+                  </span>
+                  <span className="leading-[37.274px] text-[22.538px] text-white">{`É uma marca que `}</span>
+                </p>
+                <p className="leading-[24.272px] text-[22.538px]">Como a lente Air Force, desenvolvida para consumidores exigentes.</p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col h-[71px] items-center justify-center relative shrink-0 w-[1278px]" data-node-id="2076:118">
+            <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[40px] relative shrink-0 text-[32px] text-center text-white tracking-[-1.6px]" data-node-id="2076:119">
+              Isso cria identidade, margem e fidelização.
+            </p>
+          </div>
+          <div className="bg-gradient-to-r content-stretch flex from-[#b6181d] gap-[10px] h-[50px] items-center justify-center px-[10px] relative rounded-[10px] shrink-0 to-[#850206] w-[391px]" data-name="Botão" data-node-id="2076:124">
+            <p className="font-['Roboto_Condensed:Light',sans-serif] font-light leading-[0px] relative shrink-0 text-[26px] text-center text-white tracking-[-0.78px]" data-node-id="2076:125">
+              Conheça o ecossistema DUTY
+            </p>
+            <div className="relative shrink-0 size-[30px]" data-node-id="2076:126">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle10} />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="-translate-x-1/2 absolute bg-gradient-to-t content-stretch flex flex-col from-[#97090e] h-[800px] items-center justify-center left-[calc(50%+0.5px)] to-[#6e0609] top-[7126px] w-[2561px]" data-name="Dobra 9" data-node-id="2076:144">
+        <div className="content-stretch flex flex-col h-[800px] items-center justify-center relative shrink-0 w-[2561px]" data-node-id="2076:145">
+          <div className="content-stretch flex flex-col h-[800px] items-center justify-between relative shrink-0" data-node-id="2081:164">
+            <div className="content-stretch flex h-[800px] items-center justify-center relative shrink-0 w-[1278px]" data-node-id="2081:165">
+              <div className="content-stretch flex flex-col h-[800px] items-start justify-center px-[20px] py-[38px] relative shrink-0 w-[637px]" data-node-id="2081:168">
+                <div className="content-stretch flex flex-col gap-[30px] items-start relative shrink-0 w-full" data-node-id="2081:169">
+                  <div className="content-stretch flex flex-col gap-[30px] h-[206px] items-start relative shrink-0 text-white w-full whitespace-nowrap" data-node-id="2081:170">
+                    <div className="font-['Montserrat:Bold',sans-serif] font-bold leading-[40px] relative shrink-0 text-[32px] tracking-[-1.6px]" data-node-id="2081:171">
+                      <p className="mb-0">{`Uma marca que já ganhou destaque `}</p>
+                      <p>nacional</p>
+                    </div>
+                    <div className="font-['Montserrat:Light',sans-serif] font-light leading-[32px] relative shrink-0 text-[26px] tracking-[-1.3px]" data-node-id="2081:172">
+                      <p className="mb-0">{`A DUTY já aparece em veículos como Pequenas `}</p>
+                      <p className="mb-0">{`Empresas & Grandes Negócios, reforçando sua `}</p>
+                      <p>credibilidade e potencial de crescimento.</p>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col h-[96px] items-start relative shrink-0" data-node-id="2081:173">
+                    <div className="content-stretch flex flex-col h-[57px] items-start relative shrink-0 w-full" data-node-id="2081:188">
+                      <div className="font-['Montserrat:Light',sans-serif] font-light leading-[32px] relative shrink-0 text-[26px] text-white tracking-[-1.3px] whitespace-nowrap" data-node-id="2081:189">
+                        <p className="mb-0">{`Empreendedores que buscam diferenciação `}</p>
+                        <p className="mb-0">{`encontram na DUTY um modelo moderno, `}</p>
+                        <p>autoral e alinhado com o novo consumidor óptico.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="h-[167px] relative rounded-[20px] shrink-0 w-[314px]" data-node-id="2081:196">
+                    <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[20px]">
+                      <img alt="" className="absolute h-[102.13%] left-[-0.4%] max-w-none top-[-1.05%] w-[101.15%]" src={imgRectangle22} />
+                    </div>
+                  </div>
+                  <div className="border border-solid border-white content-stretch flex gap-[10px] h-[50px] items-center justify-center px-[10px] relative rounded-[10px] shrink-0 w-[386px]" data-name="Botão" data-node-id="2081:190">
+                    <p className="font-['Roboto_Condensed:Light',sans-serif] font-light leading-[0px] relative shrink-0 text-[26px] text-center text-white tracking-[-0.78px]" data-node-id="2081:191">
+                      Quero ser um franqueado DUTY
+                    </p>
+                    <div className="relative shrink-0 size-[30px]" data-node-id="2081:192">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle10} />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col h-[800px] items-center justify-center px-[25px] py-[65px] relative shrink-0 w-[638px]" data-node-id="2081:166">
+                <div className="h-[620px] relative rounded-[20px] shrink-0 w-[496px]" data-node-id="2081:167">
+                  <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[20px]">
+                    <img alt="" className="absolute left-0 max-w-none size-full top-0" src={imgRectangle23} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="-translate-x-1/2 absolute bg-white content-stretch flex flex-col h-[290px] items-center justify-between left-1/2 top-[7926px] w-[2560px]" data-name="Dobra 10" data-node-id="2081:197">
+        <div className="content-stretch flex flex-col gap-[54px] h-[290px] items-center justify-center py-[23px] relative shrink-0 w-[1280px]" data-node-id="2081:198">
+          <div className="content-stretch flex flex-col h-[40px] items-center relative shrink-0 w-full" data-name="Título" data-node-id="2081:199">
+            <p className="font-['Montserrat:Bold',sans-serif] font-bold leading-[40px] relative shrink-0 text-[#161616] text-[32px] text-center tracking-[-1.6px]" data-node-id="2081:200">
+              O mercado está crescendo. As melhores regiões são limitadas.
+            </p>
+          </div>
+          <div className="content-stretch flex h-[115px] items-start relative shrink-0" data-node-id="2081:216">
+            <div className="content-stretch flex flex-col gap-[45px] items-start justify-center relative shrink-0" data-node-id="2081:217">
+              <div className="content-stretch flex gap-[15.871px] items-center relative shrink-0" data-node-id="2081:232">
+                <div className="content-stretch flex gap-[5.29px] h-[28px] items-center relative shrink-0 w-[360px]" data-node-id="2081:218">
+                  <div className="relative shrink-0 size-[28.567px]" data-node-id="2081:219">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                  </div>
+                  <div className="font-['Montserrat:Bold',sans-serif] font-bold leading-[27.509px] relative shrink-0 text-[27.509px] text-black tracking-[-1.3755px] whitespace-nowrap" data-node-id="2081:220">
+                    <p className="mb-0">{`um setor essencial `}</p>
+                    <p>e recorrente</p>
+                  </div>
+                </div>
+                <div className="content-stretch flex gap-[5.29px] h-[28px] items-center relative shrink-0 w-[290px]" data-node-id="2081:221">
+                  <div className="relative shrink-0 size-[28.567px]" data-node-id="2081:222">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                  </div>
+                  <div className="font-['Montserrat:Bold',sans-serif] font-bold leading-[27.509px] relative shrink-0 text-[27.509px] text-black tracking-[-1.3755px] whitespace-nowrap" data-node-id="2081:223">
+                    <p className="mb-0">{`alto potencial `}</p>
+                    <p>de lucro</p>
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex gap-[15.871px] items-center relative shrink-0" data-node-id="2081:231">
+                <div className="content-stretch flex gap-[5.29px] h-[29px] items-center relative shrink-0 w-[360px]" data-node-id="2081:224">
+                  <div className="relative shrink-0 size-[28.567px]" data-node-id="2081:225">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                  </div>
+                  <div className="font-['Montserrat:Bold',sans-serif] font-bold leading-[27.509px] relative shrink-0 text-[27.509px] text-black tracking-[-1.3755px] whitespace-nowrap" data-node-id="2081:226">
+                    <p className="mb-0">{`marca autoral `}</p>
+                    <p>e diferenciada</p>
+                  </div>
+                </div>
+                <div className="content-stretch flex gap-[5.29px] h-[29px] items-center relative shrink-0 w-[290px]" data-node-id="2081:227">
+                  <div className="relative shrink-0 size-[28.567px]" data-node-id="2081:228">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle12} />
+                  </div>
+                  <div className="font-['Montserrat:Bold',sans-serif] font-bold leading-[27.509px] relative shrink-0 text-[27.509px] text-black tracking-[-1.3755px] whitespace-nowrap" data-node-id="2081:229">
+                    <p className="mb-0">{`suporte e visão `}</p>
+                    <p>de longo prazo</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="-translate-x-1/2 absolute bg-[#f3f2f6] content-stretch flex flex-col h-[1204px] items-center justify-center left-1/2 py-px top-[8216px] w-[2560px]" data-name="Dobra 11" data-node-id="2081:234">
+        <div className="content-stretch flex flex-col gap-[50px] h-[1194px] items-center justify-center relative shrink-0 w-[1281px]" data-node-id="2081:235">
+          <div className="content-stretch flex flex-col gap-[10px] h-[126px] items-center relative shrink-0 text-[#150424] text-center w-full" data-name="Título" data-node-id="2081:236">
+            <div className="flex flex-col font-['Roboto_Condensed:Medium',sans-serif] font-medium justify-center leading-[0] relative shrink-0 text-[55px] tracking-[-2.75px] whitespace-nowrap" data-node-id="2081:237">
+              <p className="leading-[55px]">Essa Franquia foi feita para você.</p>
+            </div>
+            <p className="font-['Roboto_Condensed:Light',sans-serif] font-light leading-[55px] relative shrink-0 text-[35px] tracking-[0.35px]" data-node-id="2081:238">
+              Preencha o formulário e receba a apresentação completa
+            </p>
+          </div>
+          <div className="bg-[#f5f5f5] content-stretch flex h-[764px] items-center py-[50px] relative rounded-[20px] shadow-[0px_0px_20.1px_0px_rgba(0,0,0,0.25)] shrink-0 w-[737px]" data-node-id="2081:239">
+            <div className="content-stretch flex flex-col h-[764px] items-start justify-center relative rounded-[56.558px] shrink-0 w-[737px]" data-node-id="2081:240">
+              <div className="content-stretch flex flex-col gap-[13px] h-[761px] items-start justify-center px-[40px] py-[30px] relative shrink-0 w-full" data-node-id="2081:241">
+                <div className="content-stretch flex flex-col gap-[7.07px] items-start justify-center p-[10px] relative shrink-0 w-full" data-name="Footer" data-node-id="2081:242">
+                  <p className="font-['Roboto_Condensed:Regular',sans-serif] font-normal leading-[normal] relative shrink-0 text-[#0b0b0b] text-[25px] tracking-[-1.25px]" data-node-id="2081:243">
+                    Nome:
+                  </p>
+                  <div className="border border-[#a7a7a7] border-solid h-[47px] rounded-[8px] shrink-0 w-full" data-node-id="2081:244" />
+                </div>
+                <div className="content-stretch flex flex-col gap-[7.07px] items-start justify-center p-[10px] relative shrink-0 w-full" data-name="Footer" data-node-id="2081:245">
+                  <p className="font-['Roboto_Condensed:Regular',sans-serif] font-normal leading-[normal] relative shrink-0 text-[#0b0b0b] text-[25px] tracking-[-1.25px]" data-node-id="2081:246">
+                    E-mail:
+                  </p>
+                  <div className="border border-[#a7a7a7] border-solid h-[47px] rounded-[8px] shrink-0 w-full" data-node-id="2081:247" />
+                </div>
+                <div className="content-stretch flex flex-col gap-[7.07px] items-start justify-center p-[10px] relative shrink-0 w-full" data-name="Footer" data-node-id="2081:248">
+                  <p className="font-['Roboto_Condensed:Regular',sans-serif] font-normal leading-[normal] relative shrink-0 text-[#0b0b0b] text-[25px] tracking-[-1.25px]" data-node-id="2081:249">
+                    Telefone:
+                  </p>
+                  <div className="border border-[#a7a7a7] border-solid h-[47px] rounded-[8px] shrink-0 w-full" data-node-id="2081:250" />
+                </div>
+                <div className="content-stretch flex flex-col gap-[7.07px] h-[227px] items-start justify-center px-[10px] py-[16.261px] relative shrink-0 w-full" data-name="Footer" data-node-id="2081:251">
+                  <p className="font-['Roboto_Condensed:Regular',sans-serif] font-normal leading-[normal] relative shrink-0 text-[#0b0b0b] text-[25px] tracking-[-1.25px]" data-node-id="2081:252">
+                    Capital Para Investimento:
+                  </p>
+                  <div className="content-stretch flex flex-col gap-[15px] h-[183px] items-start justify-center overflow-clip py-[10px] relative shrink-0 w-full" data-node-id="2081:253">
+                    <div className="content-stretch flex gap-[10px] items-center relative shrink-0" data-node-id="2081:254">
+                      <div className="bg-[#f3f2f6] shadow-[1px_1px_2px_0px_rgba(0,0,0,0.25)] shrink-0 size-[17.516px]" data-node-id="2081:255" />
+                      <p className="font-['Roboto_Condensed:Regular',sans-serif] font-normal leading-[normal] relative shrink-0 text-[25px] text-black tracking-[-1.25px]" data-node-id="2081:256">
+                        Menos de R$130 mil
+                      </p>
+                    </div>
+                    <div className="content-stretch flex gap-[16px] items-center relative shrink-0" data-node-id="2081:257">
+                      <div className="bg-[#f3f2f6] shadow-[1px_1px_2px_0px_rgba(0,0,0,0.25)] shrink-0 size-[17.516px]" data-node-id="2081:258" />
+                      <p className="font-['Roboto_Condensed:Regular',sans-serif] font-normal leading-[normal] relative shrink-0 text-[25px] text-black tracking-[-1.25px]" data-node-id="2081:259">
+                        De R$130 mil a R$200 mil
+                      </p>
+                    </div>
+                    <div className="content-stretch flex gap-[16px] items-center relative shrink-0" data-node-id="2081:260">
+                      <div className="bg-[#f3f2f6] shadow-[1px_1px_2px_0px_rgba(0,0,0,0.25)] shrink-0 size-[17.516px]" data-node-id="2081:261" />
+                      <p className="font-['Roboto_Condensed:Regular',sans-serif] font-normal leading-[normal] relative shrink-0 text-[25px] text-black tracking-[-1.25px]" data-node-id="2081:262">
+                        De R$201 mil a R$300 mil
+                      </p>
+                    </div>
+                    <div className="content-stretch flex gap-[16px] items-center relative shrink-0" data-node-id="2081:263">
+                      <div className="bg-[#f3f2f6] shadow-[1px_1px_2px_0px_rgba(0,0,0,0.25)] shrink-0 size-[17.516px]" data-node-id="2081:264" />
+                      <p className="font-['Roboto_Condensed:Regular',sans-serif] font-normal leading-[normal] relative shrink-0 text-[25px] text-black tracking-[-1.25px]" data-node-id="2081:265">
+                        Mais de R$300 mil
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div className="bg-[#a237d7] content-stretch flex flex-col h-[45px] items-center justify-center px-[40px] relative rounded-[10px] shrink-0 w-[647px]" data-name="BOTÃO" data-node-id="2081:266">
+                  <p className="font-['Roboto_Condensed:SemiBold',sans-serif] font-semibold leading-[55px] relative shrink-0 text-[28px] text-center text-white tracking-[-1.4px]" data-node-id="2081:267">
+                    Enviar Dados
+                  </p>
+                </div>
+                <div className="font-['Roboto_Condensed:Light',sans-serif] font-['Roboto_Condensed:Regular',sans-serif] font-light font-normal leading-[0] relative shrink-0 text-[#3d3d3d] text-[0px] text-[20px] tracking-[-0.8px] whitespace-nowrap" data-node-id="2081:268">
+                  <p className="mb-0">
+                    <span className="leading-[21px]">{`Ao tocar no botão, você aceita nossos `}</span>
+                    <a className="[text-decoration-skip-ink:none] cursor-pointer decoration-solid leading-[21px] text-[#3d3d3d] underline" href="https://onovomercado.com/m10m-termos-de-uso/?src=v3_928f88c0-c6a9-4914-93ca-7d41075a231d_68c2f8e48cfc830af9794365_0">
+                      <span className="[text-decoration-skip-ink:none] decoration-solid leading-[21px]" href="https://onovomercado.com/m10m-termos-de-uso/?src=v3_928f88c0-c6a9-4914-93ca-7d41075a231d_68c2f8e48cfc830af9794365_0">{`Termos de Uso e Política de Privacidade `}</span>
+                    </a>
+                    <span className="leading-[21px]">{`, `}</span>
+                  </p>
+                  <p className="leading-[21px]">incluindo cookies e envio de comunicações.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="absolute bg-[#b4171c] h-[20px] left-0 top-[4482px] w-[2561px]" data-node-id="2076:143" />
+      <div className="absolute bg-[#1d4b93] h-[10px] left-0 top-[800px] w-[2561px]" data-node-id="207:264" />
+      <div className="absolute bg-[#1d4b93] h-[10px] left-0 top-[1028px] w-[2561px]" data-node-id="2028:41" />
+      <div className="absolute bg-white h-[20px] left-0 top-[2062px] w-[2561px]" data-node-id="207:266" />
+    </div>
+  );
+}
+
+### ITEM SEPARATOR ###
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+### ITEM SEPARATOR ###
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+### ITEM SEPARATOR ###
+
+Images and SVGs will be stored as constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000'. These constants will be used in the code as the source for the image, ex: <img src={image} />. Image assets are stored on a remote server for 7 days and can be fetched using the provided URLs until they expire.
+
+### ITEM SEPARATOR ###
+
+IMPORTANT: After you call this tool, you MUST call get_screenshot to get a screenshot of the node for context.

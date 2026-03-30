@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário Vaapty - Apresentação Complete</title>
+
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-NJZLVVX2');</script>
+    <!-- End Google Tag Manager -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;500;600;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- intl-tel-input CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.2.0/build/css/intlTelInput.css">
+
+    <style>
+        :root {
+            --roxo-escuro: #150424;
+            --roxo-medio: #3f1c66;
+            --roxo-botao: #651c83;
+            --roxo-claro: #a237d7;
+            --cinza-form: #f5f5f5;
+            --texto-escuro: #161616;
+            --texto-tabela: #0b0b0b;
+            --texto-legal: #3d3d3d;
+            --borda-input: #a7a7a7;
+            --branco: #ffffff;
+        }
+
+        body {
+            font-family: 'Roboto Condensed', sans-serif;
+            background-color: var(--roxo-escuro);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .form-card {
+            background: white;
+            max-width: 600px;
+            width: 100%;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .form-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .form-header h2 {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--roxo-escuro);
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+
+        .form-header p {
+            font-size: 16px;
+            color: var(--texto-legal);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--texto-tabela);
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            height: 45px;
+            background: var(--cinza-form);
+            border: 1px solid var(--borda-input);
+            border-radius: 8px;
+            padding: 0 15px;
+            font-family: 'Roboto Condensed', sans-serif;
+            font-size: 16px;
+            color: var(--texto-escuro);
+            outline: none;
+        }
+
+        .form-group select {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='%23161616' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 15px center;
+        }
+
+        .radio-options {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .radio-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+        }
+
+        .radio-item span {
+            font-size: 17px;
+            color: var(--texto-tabela);
+        }
+
+        .btn-send {
+            width: 100%;
+            height: 50px;
+            background: var(--roxo-escuro);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 20px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: all 0.3s;
+        }
+
+        .btn-send:hover {
+            background: var(--roxo-medio);
+            transform: translateY(-2px);
+        }
+
+        .form-footer {
+            margin-top: 20px;
+            font-size: 13px;
+            color: var(--texto-legal);
+            text-align: center;
+            line-height: 1.4;
+        }
+
+        /* intl-tel-input integration styles */
+        .iti {
+            width: 100%;
+        }
+
+        .iti__country-list {
+            background: #fff !important;
+            color: #333 !important;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .iti__country-name,
+        .iti__dial-code {
+            color: #333 !important;
+        }
+
+        /* Success message state */
+        .success-message {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        .success-message h3 {
+            color: var(--roxo-escuro);
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NJZLVVX2" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <div class="form-card" id="form-container">
+        <div class="form-header">
+            <h2>Essa Franquia foi feita para você.</h2>
+            <p>Preencha o formulário e receba a apresentação completa</p>
+        </div>
+
+        <form id="_form_7_" method="POST" action="https://maximuss.activehosted.com/proc.php">
+            <input type="hidden" name="u" value="7" />
+            <input type="hidden" name="f" value="7" />
+            <input type="hidden" name="s" />
+            <input type="hidden" name="c" value="0" />
+            <input type="hidden" name="m" value="0" />
+            <input type="hidden" name="act" value="sub" />
+            <input type="hidden" name="v" value="2" />
+            <input type="hidden" name="or" value="45323c76-7c2e-4398-85c3-5a7c4086e702" />
+
+            <div class="form-group">
+                <label>Nome completo</label>
+                <input type="text" name="fullname" placeholder="Seu nome" required />
+            </div>
+
+            <div class="form-group">
+                <label>E-mail</label>
+                <input type="email" name="email" placeholder="Seu melhor e-mail" required />
+            </div>
+
+            <div class="form-group">
+                <label>Telefone</label>
+                <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000" required />
+            </div>
+
+            <div class="form-group">
+                <label>Quando pretende assumir?</label>
+                <select name="field[27]" required>
+                    <option value="" disabled selected>Selecione uma opção</option>
+                    <option value="Imediatamente">Imediatamente</option>
+                    <option value="Em até 30 dias">Em até 30 dias</option>
+                    <option value="Em até 60 dias">Em até 60 dias</option>
+                    <option value="Em até 90 dias">Em até 90 dias</option>
+                    <option value="Preciso de mais tempo">Preciso de mais tempo</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Investimento disponível</label>
+                <div class="radio-options">
+                    <label class="radio-item">
+                        <input type="radio" name="field[7]" value="De R$ 195 a R$ 249 mil" required>
+                        <span>De R$ 195 a R$ 249 mil</span>
+                    </label>
+                    <label class="radio-item">
+                        <input type="radio" name="field[7]" value="De R$250 a R$349 mil">
+                        <span>De R$250 a R$349 mil</span>
+                    </label>
+                    <label class="radio-item">
+                        <input type="radio" name="field[7]" value="+ de R$350 mil">
+                        <span>+ de R$350 mil</span>
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-send">RECEBER APRESENTAÇÃO</button>
+
+            <div class="form-footer">
+                Ao clicar em enviar, você concorda com nossos termos de privacidade e autoriza o contato comercial.
+            </div>
+        </form>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.2.0/build/js/intlTelInput.min.js"></script>
+    <script>
+        (function () {
+            const form = document.getElementById('_form_7_');
+            const phoneInput = document.getElementById('phone');
+            let iti;
+
+            // Inicializa Telefone
+            iti = window.intlTelInput(phoneInput, {
+                loadUtils: () => import('https://cdn.jsdelivr.net/npm/intl-tel-input@25.2.0/build/js/utils.js'),
+                separateDialCode: true,
+                initialCountry: 'auto',
+                geoIpLookup: (success) => {
+                    fetch('https://maximuss.activehosted.com/api/public/geo.php')
+                        .then(res => res.json())
+                        .then(data => success(data.country_code || 'BR'))
+                        .catch(() => success('BR'));
+                }
+            });
+
+            // Envio do formulário
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                // Garante que o telefone envie o formato internacional
+                const fullNumber = iti.getNumber();
+                phoneInput.value = fullNumber;
+
+                const submitBtn = form.querySelector('.btn-send');
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Enviando...';
+
+                // Serialização manual para garantir compatibilidade Active Campaign
+                const formData = new FormData(form);
+                const params = new URLSearchParams();
+                formData.forEach((value, key) => {
+                    params.append(key, value);
+                });
+
+                // Injeção de script via JSONP (Método Active Campaign)
+                const script = document.createElement('script');
+                script.src = `https://maximuss.activehosted.com/proc.php?${params.toString()}&jsonp=true`;
+
+                script.onerror = function () {
+                    alert('Houve um erro no envio. Por favor, tente novamente.');
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'RECEBER APRESENTAÇÃO';
+                };
+
+                document.head.appendChild(script);
+            });
+
+            // Callback de Sucesso (Chamado pelo script do Active Campaign)
+            window._show_thank_you = function (id, message) {
+                // Notifica GTM
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    'event': 'form_lead',
+                    'form_id': id
+                });
+
+                // Mostra mensagem de sucesso na tela
+                document.getElementById('form-container').innerHTML = `
+                    <div class="success-message">
+                        <h3>Enviado com Sucesso!</h3>
+                        <p>Obrigado pelo seu interesse. Em breve um de nossos consultores entrará em contato.</p>
+                    </div>
+                `;
+            };
+
+            // Callback de Erro
+            window._show_error = function (id, message) {
+                alert(message || 'Erro ao processar. Verifique os dados.');
+                const submitBtn = form.querySelector('.btn-send');
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'RECEBER APRESENTAÇÃO';
+            };
+        })();
+    </script>
+</body>
+
+</html>

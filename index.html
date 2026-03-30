@@ -1,0 +1,3538 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DUTY Franquias – Invista em uma franquia óptica autoral</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Roboto+Condensed:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <style>
+    /* Fix intl-tel-input layout */
+    .iti {
+      width: 100%;
+      display: block;
+    }
+
+    .iti__country-list {
+      background-color: #ffffff !important;
+      color: #333333 !important;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      z-index: 10000;
+    }
+
+    .iti__country-name,
+    .iti__dial-code {
+      color: #333333 !important;
+    }
+
+    .iti__selected-dial-code {
+      color: #333333 !important;
+      margin-left: 4px;
+    }
+
+    .iti--separate-dial-code .iti__selected-flag {
+      background-color: rgba(0, 0, 0, 0.05);
+      border-radius: 12px 0 0 12px;
+    }
+
+    /* ── RESET & BASE ── */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      width: 100%;
+      background: #000;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    /* Logo mobile — escondida no desktop */
+    .mobile-logo {
+      display: none;
+    }
+
+    /* ── LAYOUT WRAPPER ── */
+    .page-wrap {
+      width: 100%;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 1280px;
+      margin: 0 auto;
+    }
+
+    /* ══════════════════════════════════════════
+       DOBRA 01 – HERO  (black bg)
+    ══════════════════════════════════════════ */
+    .dobra01 {
+      background-image: url('background-hero-section-v2.png');
+      background-size: cover;
+      background-position: center top;
+      background-repeat: no-repeat;
+      background-color: #000;
+      width: 100%;
+      height: 800px;
+      padding: 64px 0 80px;
+      box-sizing: border-box;
+    }
+
+    .dobra01-inner {
+      width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 23px;
+      align-items: flex-start;
+    }
+
+    .dobra01-titulo {
+      display: flex;
+      flex-direction: column;
+      gap: 23px;
+      align-items: flex-start;
+      color: #fff;
+      max-width: 640px;
+    }
+
+    .dobra01-headline {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 50px;
+      line-height: 56px;
+      letter-spacing: -2px;
+      color: #fff;
+    }
+
+    .dobra01-sub {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 33px;
+      line-height: 42px;
+      letter-spacing: -0.99px;
+      color: #fff;
+    }
+
+    .dobra01-sub .red-bold {
+      font-weight: 700;
+      color: #b7181d;
+      line-height: 42px;
+    }
+
+    .dobra01-sub .bold-white {
+      font-weight: 700;
+      color: #fff;
+    }
+
+    /* Feature boxes */
+    .dobra01-boxes {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+      height: 96px;
+    }
+
+    .feature-box {
+      border: 1px solid #b7181d;
+      border-radius: 10px;
+      width: 184px;
+      height: 84px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 10px;
+    }
+
+    .feature-box-text {
+      font-family: 'Roboto Condensed', sans-serif;
+      font-weight: 300;
+      font-size: 28px;
+      line-height: 28px;
+      letter-spacing: -1.4px;
+      color: #fff;
+      text-align: center;
+    }
+
+    /* CTA Button – red gradient */
+    .btn-red {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      height: 50px;
+      padding: 0 10px;
+      border-radius: 10px;
+      background: linear-gradient(to right, #b7181d, #850206);
+      cursor: pointer;
+      text-decoration: none;
+      border: none;
+      width: 585px;
+    }
+
+    .btn-red-text {
+      font-family: 'Roboto Condensed', sans-serif;
+      font-weight: 300;
+      font-size: 26px;
+      color: #fff;
+      letter-spacing: -0.78px;
+      text-align: center;
+      line-height: 1;
+    }
+
+    .btn-icon {
+      width: 30px;
+      height: 30px;
+      object-fit: cover;
+      flex-shrink: 0;
+      transform: scaleX(-1);
+    }
+
+    /* Blue gradient button */
+    .btn-blue {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      height: 50px;
+      padding: 0 10px;
+      border-radius: 10px;
+      background: linear-gradient(to right, #3550d0, #2c069e);
+      cursor: pointer;
+      text-decoration: none;
+      border: none;
+      width: 585px;
+    }
+
+    .btn-blue-text {
+      font-family: 'Roboto Condensed', sans-serif;
+      font-weight: 300;
+      font-size: 26px;
+      color: #fff;
+      letter-spacing: -0.78px;
+      text-align: center;
+      line-height: 1;
+    }
+
+    /* Separator blue bar */
+    .bar-blue-10 {
+      width: 100%;
+      height: 10px;
+      background: #1d4b93;
+    }
+
+    /* ══════════════════════════════════════════
+       DOBRA 2 – White, headline
+    ══════════════════════════════════════════ */
+    .dobra02 {
+      background: #fff;
+      width: 100%;
+      padding: 23px 0;
+    }
+
+    .dobra02-inner {
+      width: 1280px;
+      margin: 0 auto;
+      min-height: 172px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .dobra02-headline {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: -1.6px;
+      color: #161616;
+      text-align: center;
+    }
+
+    /* ══════════════════════════════════════════
+       DOBRA 2.5 – Red gradient, market stats
+    ══════════════════════════════════════════ */
+    .dobra025 {
+      background: linear-gradient(to top, #97090e, #6e0609);
+      width: 100%;
+      padding: 50px 0;
+    }
+
+    .dobra025-inner {
+      width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 23px;
+      align-items: center;
+    }
+
+    .dobra025-title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      width: 100%;
+    }
+
+    .dobra025-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: -1.6px;
+      color: #fff;
+    }
+
+    .dobra025-body {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 26px;
+      line-height: 33px;
+      letter-spacing: -1.3px;
+      color: #fff;
+    }
+
+    .dobra025-chart {
+      width: 554px;
+      height: 554px;
+      flex-shrink: 0;
+      object-fit: cover;
+    }
+
+    .dobra025-bottom-text {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: -1.6px;
+      color: #fff;
+      text-align: center;
+    }
+
+    /* ══════════════════════════════════════════
+       DOBRA 3 – Blue/navy gradient, Wizard
+    ══════════════════════════════════════════ */
+    .dobra03 {
+      background: linear-gradient(to top, #354fcf, #2c069e);
+      width: 100%;
+      padding: 50px 0;
+    }
+
+    .dobra03-inner {
+      width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 23px;
+      align-items: center;
+    }
+
+    .dobra03-row {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      width: 100%;
+    }
+
+    .dobra03-left {
+      flex: 0 0 637px;
+      display: flex;
+      flex-direction: column;
+      gap: 31px;
+      padding-right: 20px;
+    }
+
+    .dobra03-headline {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: -1.6px;
+      color: #fff;
+    }
+
+    .dobra03-body {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 26px;
+      line-height: 33px;
+      letter-spacing: -1.3px;
+      color: #fff;
+    }
+
+    .dobra03-body .red-bold {
+      font-weight: 700;
+      color: #b7181d;
+    }
+
+    .dobra03-body .bold {
+      font-weight: 700;
+    }
+
+    .dobra03-bullets {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .bullet-row {
+      display: flex;
+      gap: 5px;
+      align-items: center;
+    }
+
+    .bullet-row.top {
+      align-items: flex-start;
+    }
+
+    .bullet-icon {
+      width: 27px;
+      height: 27px;
+      flex-shrink: 0;
+      object-fit: cover;
+    }
+
+    .bullet-text {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 26px;
+      line-height: 33px;
+      letter-spacing: -1.3px;
+      color: #fff;
+    }
+
+    .dobra03-quote {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-style: italic;
+      font-size: 26px;
+      line-height: 33px;
+      letter-spacing: -1.3px;
+      color: #fff;
+    }
+
+    .dobra03-right {
+      flex: 0 0 640px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 0;
+    }
+
+    .dobra03-img-wrap {
+      width: 491px;
+      height: 559px;
+      border-radius: 20px;
+      overflow: hidden;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .dobra03-img-wrap img {
+      position: absolute;
+      width: 206.27%;
+      height: 120.31%;
+      left: -58.28%;
+      top: -20.33%;
+      max-width: none;
+      object-fit: cover;
+    }
+
+    .dobra03-btn-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+    }
+
+    /* White separator bar */
+    .bar-white-20 {
+      width: 100%;
+      height: 20px;
+      background: #fff;
+    }
+
+    /* ══════════════════════════════════════════
+       DOBRA 4 – Black bg, 4 cards
+    ══════════════════════════════════════════ */
+    .dobra04 {
+      background: #000;
+      width: 100%;
+      padding: 50px 0;
+    }
+
+    .dobra04-inner {
+      width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 43px;
+      align-items: center;
+    }
+
+    .dobra04-title-block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      width: 100%;
+    }
+
+    .dobra04-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: -1.6px;
+      color: #fff;
+    }
+
+    .dobra04-subtitle {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 26px;
+      line-height: 43px;
+      letter-spacing: -1.3px;
+      color: #fff;
+    }
+
+    .dobra04-cards {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      width: 100%;
+    }
+
+    .card-white {
+      background: #fff;
+      border-radius: 14.895px;
+      width: 303px;
+      min-height: 357px;
+      padding: 29px 23px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      overflow: hidden;
+      flex-shrink: 0;
+      flex: 1;
+    }
+
+    .card-icon {
+      width: 69px;
+      height: 69px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .card-icon-tall {
+      width: 76px;
+      height: 80px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .card-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 22px;
+      line-height: 28px;
+      color: #000;
+      letter-spacing: -1.1px;
+    }
+
+    .card-body {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 20px;
+      line-height: 24px;
+      color: #000;
+      letter-spacing: -1px;
+    }
+
+    .card-text-block {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .dobra04-tagline {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: -1.6px;
+      color: #b7181d;
+      text-align: center;
+    }
+
+    .btn-red-narrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      height: 50px;
+      padding: 0 10px;
+      border-radius: 10px;
+      background: linear-gradient(to right, #b7181d, #850206);
+      cursor: pointer;
+      text-decoration: none;
+      border: none;
+    }
+
+    /* ══════════════════════════════════════════
+       DOBRA 5 – White, why invest
+    ══════════════════════════════════════════ */
+    .dobra05 {
+      background: #fff url('fundo-branco.webp') center center no-repeat;
+      background-size: 70%;
+      width: 100%;
+      padding: 60px 0;
+    }
+
+    .dobra05-inner {
+      width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .dobra05-img {
+      width: 560px;
+      flex-shrink: 0;
+    }
+
+    .dobra05-img img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 16px;
+    }
+
+    .dobra05-content {
+      width: 637px;
+      display: flex;
+      flex-direction: column;
+      gap: 23px;
+    }
+
+    .dobra05-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: -1.6px;
+      color: #080406;
+    }
+
+    .dobra05-intro {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 26px;
+      line-height: 33px;
+      letter-spacing: -1.3px;
+      color: #080406;
+    }
+
+    .dobra05-intro .red-bold {
+      font-weight: 700;
+      color: #b7181d;
+    }
+
+    .dobra05-bullets {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .bullet-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .bullet-label {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 26px;
+      line-height: 33px;
+      letter-spacing: -1.3px;
+      color: #080406;
+    }
+
+    .bullet-desc {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 26px;
+      line-height: 33px;
+      letter-spacing: -1.3px;
+      color: #080406;
+      padding-left: 32px;
+    }
+
+    /* Red separator bar */
+    .bar-red-20 {
+      width: 100%;
+      height: 20px;
+      background: #b4171c;
+    }
+
+    /* ══════════════════════════════════════════
+       DOBRA 6 – White, market data + images
+    ══════════════════════════════════════════ */
+    .dobra06 {
+      background: #fff;
+      width: 100%;
+      padding: 23px 0 40px;
+    }
+
+    .dobra06-inner {
+      width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0;
+    }
+
+    .dobra06-main-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: -1.6px;
+      color: #080406;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .dobra06-row {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      min-height: 400px;
+    }
+
+    .dobra06-img-col {
+      flex: 0 0 638px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 25px;
+    }
+
+    .dobra06-img-wrap {
+      width: 546px;
+      height: 280px;
+      border-radius: 20px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .dobra06-img-wrap img {
+      position: absolute;
+      width: 117.01%;
+      height: 152.05%;
+      left: -16.99%;
+      top: -41.04%;
+      max-width: none;
+      object-fit: cover;
+    }
+
+    .dobra06-img-wrap2 {
+      width: 546px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .dobra06-img-wrap2 img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .dobra06-text-col {
+      flex: 0 0 637px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 38px 20px;
+    }
+
+    .dobra06-text-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: -1.28px;
+      color: #080406;
+    }
+
+    .dobra06-source-label {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 26px;
+      line-height: 33px;
+      letter-spacing: -1.3px;
+      color: #b7181d;
+    }
+
+    .dobra06-stat-group {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .stat-item {
+      display: flex;
+      gap: 5px;
+      align-items: flex-start;
+    }
+
+    .stat-icon {
+      width: 27px;
+      height: 27px;
+      object-fit: cover;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .stat-text {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 26px;
+      line-height: 33px;
+      letter-spacing: -1.3px;
+      color: #080406;
+    }
+
+    .dobra06-btn-row {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    /* ══════════════════════════════════════════
+       DOBRA 7 – Dark #050004, support
+    ══════════════════════════════════════════ */
+    .dobra07 {
+      background: #050004;
+      width: 100%;
+      padding: 60px 0;
+    }
+
+    .dobra07-inner {
+      width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+    }
+
+    .dobra07-img-col {
+      flex: 0 0 638px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 25px;
+    }
+
+    .dobra07-img-wrap {
+      width: 546px;
+      height: 620px;
+      border-radius: 20px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .dobra07-img-wrap img {
+      position: absolute;
+      width: 170.62%;
+      height: 100.07%;
+      left: -37.17%;
+      top: 0;
+      max-width: none;
+      object-fit: cover;
+    }
+
+    .dobra07-text-col {
+      flex: 0 0 637px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      padding: 38px 20px;
+      justify-content: space-between;
+      min-height: 650px;
+    }
+
+    .dobra07-top {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .dobra07-title-block {
+      display: flex;
+      flex-direction: column;
+      color: #fff;
+    }
+
+    .dobra07-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: -1.6px;
+      color: #fff;
+    }
+
+    .dobra07-subtitle {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 26px;
+      line-height: 32px;
+      letter-spacing: -1.3px;
+      color: #fff;
+    }
+
+    .dobra07-bullets {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .dobra07-note {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 26px;
+      line-height: 32px;
+      letter-spacing: -1.3px;
+      color: #fff;
+    }
+
+    .dobra07-note .bold {
+      font-weight: 700;
+    }
+
+    /* ══════════════════════════════════════════
+       DOBRA 8 – Dark #050004, 3 product cards
+    ══════════════════════════════════════════ */
+    .dobra08 {
+      background: #050004;
+      width: 100%;
+      padding: 60px 0;
+    }
+
+    .dobra08-inner {
+      width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .dobra08-title-block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+    }
+
+    .dobra08-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: -1.6px;
+      color: #fff;
+    }
+
+    .dobra08-subtitle {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 26px;
+      line-height: 43px;
+      letter-spacing: -1.3px;
+      color: #fff;
+    }
+
+    .dobra08-cards {
+      display: flex;
+      gap: 58px;
+      align-items: flex-start;
+      justify-content: center;
+      width: 100%;
+    }
+
+    .dobra08-tagline {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: -1.6px;
+      color: #fff;
+      text-align: center;
+    }
+
+    /* ══════════════════════════════════════════
+       DOBRA 9 – Red gradient, press
+    ══════════════════════════════════════════ */
+    .dobra09 {
+      background: linear-gradient(to top, #97090e, #6e0609);
+      width: 100%;
+      padding: 60px 0;
+    }
+
+    .dobra09-inner {
+      width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+    }
+
+    .dobra09-text-col {
+      flex: 0 0 637px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      padding: 38px 20px;
+    }
+
+    .dobra09-title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      color: #fff;
+    }
+
+    .dobra09-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: -1.6px;
+      color: #fff;
+    }
+
+    .dobra09-body {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 26px;
+      line-height: 32px;
+      letter-spacing: -1.3px;
+      color: #fff;
+    }
+
+    .dobra09-note {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 26px;
+      line-height: 32px;
+      letter-spacing: -1.3px;
+      color: #fff;
+    }
+
+    .dobra09-press-img {
+      width: 314px;
+      height: 167px;
+      border-radius: 20px;
+      overflow: hidden;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .dobra09-press-img img {
+      position: absolute;
+      width: 101.15%;
+      height: 102.13%;
+      left: -0.4%;
+      top: -1.05%;
+      max-width: none;
+      object-fit: cover;
+    }
+
+    .btn-white-outline {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      height: 50px;
+      padding: 0 10px;
+      border-radius: 10px;
+      border: 1px solid #fff;
+      background: transparent;
+      cursor: pointer;
+      text-decoration: none;
+      width: 386px;
+    }
+
+    .btn-white-outline-text {
+      font-family: 'Roboto Condensed', sans-serif;
+      font-weight: 300;
+      font-size: 26px;
+      color: #fff;
+      letter-spacing: -0.78px;
+      text-align: center;
+      line-height: 1;
+    }
+
+    .dobra09-img-col {
+      flex: 0 0 638px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 25px;
+    }
+
+    .dobra09-img-wrap {
+      width: 496px;
+      height: 620px;
+      border-radius: 20px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .dobra09-img-wrap img {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      object-fit: cover;
+    }
+
+    /* ══════════════════════════════════════════
+       DOBRA 10 – White, closing summary
+    ══════════════════════════════════════════ */
+    .dobra10 {
+      background: #fff;
+      width: 100%;
+      padding: 40px 0;
+    }
+
+    .dobra10-inner {
+      width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .dobra10-headline {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: -1.6px;
+      color: #161616;
+      text-align: center;
+    }
+
+    .dobra10-features {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      align-items: flex-start;
+    }
+
+    .dobra10-row {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .dobra10-item {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      width: 340px;
+    }
+
+    .dobra10-icon {
+      width: 28px;
+      height: 28px;
+      object-fit: cover;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .dobra10-item-text {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 26px;
+      line-height: 28px;
+      letter-spacing: -1.38px;
+      color: #000;
+    }
+
+    /* ══════════════════════════════════════════
+       DOBRA 11 – Light grey, form
+    ══════════════════════════════════════════ */
+    .dobra11 {
+      background: #f3f2f6;
+      width: 100%;
+      padding: 60px 0;
+    }
+
+    .dobra11-inner {
+      width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .dobra11-title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+      text-align: center;
+      color: #150424;
+    }
+
+    .dobra11-main-title {
+      font-family: 'Roboto Condensed', sans-serif;
+      font-weight: 500;
+      font-size: 55px;
+      line-height: 55px;
+      letter-spacing: -2.75px;
+      color: #150424;
+    }
+
+    .dobra11-sub-title {
+      font-family: 'Roboto Condensed', sans-serif;
+      font-weight: 300;
+      font-size: 35px;
+      line-height: 55px;
+      letter-spacing: 0.35px;
+      color: #150424;
+    }
+
+    /* Form card */
+    .form-card {
+      background: #f5f5f5;
+      border-radius: 20px;
+      box-shadow: 0 0 20.1px 0 rgba(0, 0, 0, 0.25);
+      width: 737px;
+      padding: 50px 40px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 16px;
+    }
+
+    .form-label {
+      font-family: 'Roboto Condensed', sans-serif;
+      font-weight: 400;
+      font-size: 25px;
+      letter-spacing: -1.25px;
+      color: #0b0b0b;
+      line-height: normal;
+    }
+
+    .form-input {
+      border: 1px solid #a7a7a7;
+      border-radius: 8px;
+      height: 47px;
+      width: 100%;
+      padding: 0 12px;
+      font-family: 'Roboto Condensed', sans-serif;
+      font-size: 18px;
+      background: #fff;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-input:focus {
+      border-color: #b7181d;
+    }
+
+    .radio-group {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      padding: 10px 0;
+    }
+
+    .radio-item {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .radio-item input[type="radio"] {
+      width: 17.5px;
+      height: 17.5px;
+      accent-color: #b7181d;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .radio-label {
+      font-family: 'Roboto Condensed', sans-serif;
+      font-weight: 400;
+      font-size: 25px;
+      letter-spacing: -1.25px;
+      color: #000;
+      line-height: normal;
+    }
+
+    .btn-submit {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 45px;
+      width: 100%;
+      border-radius: 10px;
+      background: linear-gradient(to right, #b7181d, #850206);
+      border: none;
+      cursor: pointer;
+      margin-top: 16px;
+    }
+
+    .btn-submit-text {
+      font-family: 'Roboto Condensed', sans-serif;
+      font-weight: 600;
+      font-size: 28px;
+      color: #fff;
+      letter-spacing: -1.4px;
+      text-align: center;
+      line-height: 55px;
+    }
+
+    .form-legal {
+      font-family: 'Roboto Condensed', sans-serif;
+      font-weight: 300;
+      font-size: 20px;
+      line-height: 21px;
+      letter-spacing: -0.8px;
+      color: #3d3d3d;
+      margin-top: 12px;
+    }
+
+    .form-legal a {
+      color: #3d3d3d;
+      text-decoration: underline;
+    }
+
+    #_form_8_ {
+      font-size: 14px;
+      line-height: 1.6;
+      font-family: 'Roboto Condensed', sans-serif;
+      margin: 0 auto;
+      position: relative;
+      text-align: left;
+      padding: 0;
+      box-sizing: border-box;
+      background: transparent !important;
+      color: #000;
+      width: 100% !important;
+    }
+
+    #_form_8_ ._form_element {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    #_form_8_ ._form-label {
+      font-family: 'Roboto Condensed', sans-serif;
+      font-weight: 400;
+      font-size: 25px;
+      letter-spacing: -1.25px;
+      color: #0b0b0b;
+      line-height: normal;
+      margin-bottom: 7px;
+      display: block;
+    }
+
+    #_form_8_ input[type="text"],
+    #_form_8_ input[type="tel"],
+    #_form_8_ select {
+      border: 1px solid #a7a7a7;
+      border-radius: 8px;
+      height: 47px;
+      width: 100%;
+      padding: 0 12px;
+      font-family: 'Roboto Condensed', sans-serif;
+      font-size: 18px;
+      background: #fff;
+      outline: none;
+      transition: border-color 0.2s;
+      box-sizing: border-box;
+    }
+
+    #_form_8_ input[type="text"]:focus,
+    #_form_8_ input[type="tel"]:focus,
+    #_form_8_ select:focus {
+      border-color: #b7181d;
+    }
+
+    #_form_8_ ._submit {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 45px;
+      width: 100% !important;
+      border-radius: 10px;
+      background: linear-gradient(to right, #b7181d, #850206) !important;
+      border: none !important;
+      cursor: pointer;
+      margin-top: 16px;
+      font-family: 'Roboto Condensed', sans-serif;
+      font-weight: 600;
+      font-size: 28px;
+      color: #fff !important;
+      letter-spacing: -1.4px;
+      text-align: center;
+      line-height: normal;
+      -webkit-appearance: none;
+      appearance: none;
+      transition: all 0.3s ease;
+    }
+
+    #_form_8_ ._submit:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+    }
+
+    #_form_8_ ._error-inner {
+      padding: 12px 12px 12px 36px;
+      background-color: #FFDDDD;
+      background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/swap'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M16 8C16 12.4183 12.4183 16 8 16C3.58172 16 0 12.4183 0 8C0 3.58172 3.58172 0 8 0C12.4183 0 16 3.58172 16 8ZM9 3V9H7V3H9ZM9 13V11H7V13H9Z' fill='%23CA0000'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: 12px center;
+      font-size: 14px;
+      font-family: arial, sans-serif;
+      font-weight: 600;
+      color: #000;
+      border-radius: 4px;
+      margin-top: 5px;
+    }
+
+    #_form_8_ ._error-arrow {
+      display: none;
+    }
+
+    #_form_8_ .field-required {
+      color: #b7181d;
+      margin-left: 4px;
+    }
+
+    #_form_8_ ._form-thank-you {
+      font-family: 'Roboto Condensed', sans-serif;
+      font-size: 24px;
+      text-align: center;
+      color: #150424;
+      padding: 20px;
+    }
+
+    /* intl-tel-input integration */
+    #_form_8_ .iti {
+      width: 100%;
+    }
+
+    #_form_8_ .iti__country-list {
+      z-index: 100;
+    }
+
+
+
+    /* Controle de quebras de linha por device */
+    .m-br {
+      display: none;
+    }
+
+    /* ── RESPONSIVE TABLET ── */
+    @media (max-width: 1300px) {
+
+      .container,
+      .dobra01-inner,
+      .dobra02-inner,
+      .dobra025-inner,
+      .dobra03-inner,
+      .dobra04-inner,
+      .dobra05-inner,
+      .dobra06-inner,
+      .dobra07-inner,
+      .dobra08-inner,
+      .dobra09-inner,
+      .dobra10-inner,
+      .dobra11-inner {
+        width: 100%;
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+
+      .dobra03-row,
+      .dobra07-inner,
+      .dobra09-inner {
+        flex-direction: column;
+      }
+
+      .dobra03-left,
+      .dobra03-right,
+      .dobra07-img-col,
+      .dobra07-text-col,
+      .dobra09-text-col,
+      .dobra09-img-col {
+        flex: 0 0 100%;
+        width: 100%;
+      }
+
+      .dobra04-cards,
+      .dobra08-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .dobra06-row {
+        flex-direction: column;
+      }
+
+      .dobra06-img-col,
+      .dobra06-text-col {
+        flex: 0 0 100%;
+        width: 100%;
+      }
+
+      .dobra05-inner {
+        justify-content: center;
+      }
+
+      .dobra05-content {
+        width: 100%;
+        max-width: 637px;
+      }
+
+      .btn-red,
+      .btn-blue {
+        width: auto;
+        max-width: 585px;
+      }
+
+      .form-card {
+        width: 100%;
+        max-width: 737px;
+      }
+
+      .dobra10-row {
+        flex-wrap: wrap;
+      }
+
+      .dobra03-img-wrap {
+        width: 100%;
+        max-width: 491px;
+        height: 400px;
+      }
+
+      .dobra07-img-wrap {
+        width: 100%;
+        max-width: 546px;
+        height: 400px;
+      }
+
+      .dobra09-img-wrap {
+        width: 100%;
+        max-width: 496px;
+        height: 400px;
+      }
+    }
+
+    /* ── RESPONSIVE MOBILE ── */
+    @media (max-width: 768px) {
+
+      /* Quebras de linha: esconde desktop, mostra mobile */
+      .d-br {
+        display: none;
+      }
+
+      .m-br {
+        display: initial;
+      }
+
+      /* Largura 390px — conteúdo com 20px de respiro em cada lado */
+      .dobra01-inner,
+      .dobra02-inner,
+      .dobra025-inner,
+      .dobra03-inner,
+      .dobra04-inner,
+      .dobra05-inner,
+      .dobra06-inner,
+      .dobra07-inner,
+      .dobra08-inner,
+      .dobra09-inner,
+      .dobra10-inner,
+      .dobra11-inner {
+        width: 100%;
+        padding-left: 20px;
+        padding-right: 20px;
+        box-sizing: border-box;
+      }
+
+      /* Caixas de tópicos — centralizadas na página, texto interno à esquerda */
+      .dobra03-bullets,
+      .dobra05-bullets,
+      .dobra07-bullets,
+      .dobra06-stat-group {
+        width: max-content;
+        max-width: 100%;
+        align-self: center;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: left;
+      }
+
+      /* Botões — todos com mesma largura, respeitando margens */
+      .btn-red,
+      .btn-blue,
+      .btn-white-outline,
+      .btn-submit {
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box;
+      }
+
+      /* ── DOBRA 01 – HERO ── */
+      .mobile-logo {
+        display: block;
+        width: 80px;
+        height: auto;
+      }
+
+      .dobra01 {
+        padding: 44px 0 56px;
+        background-image: url('BG 01 - MOBILE LP DUTY-v2.png');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 1050px;
+      }
+
+      .dobra01-inner {
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+      }
+
+      .dobra01-titulo {
+        align-items: center;
+        max-width: 100%;
+        gap: 14px;
+      }
+
+      .dobra01-headline {
+        font-size: 28px;
+        line-height: 34px;
+        letter-spacing: -1.1px;
+      }
+
+      .dobra01-sub {
+        font-size: 22px;
+        line-height: 30px;
+        letter-spacing: -0.66px;
+      }
+
+      .dobra01-sub .red-bold {
+        line-height: 20px;
+      }
+
+      .dobra01-boxes {
+        gap: 9px;
+        height: auto;
+        justify-content: center;
+        flex-wrap: nowrap;
+      }
+
+      .feature-box {
+        width: 112px;
+        height: 62px;
+        padding: 0 7px;
+        border-radius: 7px;
+        flex-shrink: 1;
+      }
+
+      .feature-box-text {
+        font-size: 17px;
+        line-height: 21px;
+        letter-spacing: -0.85px;
+      }
+
+      .btn-red {
+        width: 100%;
+        max-width: 100%;
+        height: 48px;
+      }
+
+      .btn-blue {
+        width: 100%;
+        max-width: 100%;
+        height: 46px;
+      }
+
+      .btn-red-text,
+      .btn-blue-text {
+        font-size: 20px;
+        letter-spacing: -0.6px;
+      }
+
+      .btn-icon {
+        width: 22px;
+        height: 22px;
+      }
+
+      /* ── DOBRA 2 ── */
+      .dobra02 {
+        padding: 28px 0;
+      }
+
+      .dobra02-inner {
+        min-height: auto;
+        text-align: center;
+      }
+
+      .dobra02-headline {
+        font-size: 24px;
+        line-height: 31px;
+        letter-spacing: -1.2px;
+      }
+
+      /* ── DOBRA 2.5 ── */
+      .dobra025 {
+        padding: 44px 0;
+      }
+
+      .dobra025-inner {
+        gap: 20px;
+        align-items: center;
+        text-align: center;
+      }
+
+      .dobra025-title {
+        font-size: 24px;
+        line-height: 27px;
+        letter-spacing: -1.2px;
+        text-align: center;
+      }
+
+      .dobra025-body {
+        font-size: 22px;
+        line-height: 28px;
+        letter-spacing: -1.1px;
+        text-align: center;
+      }
+
+      .dobra025-chart {
+        width: 280px;
+        height: 280px;
+      }
+
+      .dobra025-bottom-text {
+        font-size: 24px;
+        line-height: 28px;
+        text-align: center;
+      }
+
+      /* ── DOBRA 3 ── */
+      .dobra03 {
+        padding: 44px 0;
+      }
+
+      .dobra03-inner {
+        gap: 21px;
+        align-items: center;
+      }
+
+      .dobra03-headline {
+        font-size: 24px;
+        line-height: 28px;
+        letter-spacing: -1.2px;
+        text-align: center;
+      }
+
+      .dobra03-body {
+        font-size: 22px;
+        line-height: 28px;
+        letter-spacing: -1.1px;
+        text-align: center;
+      }
+
+      .dobra03-bullets {
+        gap: 8px;
+      }
+
+      .bullet-row {
+        text-align: left;
+        align-items: flex-start;
+      }
+
+      .bullet-text {
+        font-size: 20px;
+        line-height: 24px;
+        letter-spacing: -1px;
+      }
+
+      .bullet-icon {
+        width: 22px;
+        height: 22px;
+      }
+
+      .dobra03-quote {
+        font-size: 20px;
+        line-height: 26px;
+        letter-spacing: -1px;
+        text-align: center;
+      }
+
+      .dobra03-img-wrap {
+        max-width: 100%;
+        height: 496px;
+      }
+
+      .dobra03-btn-row {
+        justify-content: center;
+      }
+
+      /* Mobile order (Figma): headline → body → bullets → FOTO → quote → btn */
+      .dobra03-row {
+        display: contents;
+      }
+
+      .dobra03-left {
+        display: contents;
+      }
+
+      .dobra03-headline {
+        order: 1;
+        width: 100%;
+      }
+
+      .dobra03-body {
+        order: 2;
+        width: 100%;
+      }
+
+      .dobra03-bullets {
+        order: 3;
+      }
+
+      .dobra03-right {
+        order: 4;
+        width: 100%;
+        padding: 0;
+      }
+
+      .dobra03-quote {
+        order: 5;
+        width: 100%;
+      }
+
+      .dobra03-btn-row {
+        order: 6;
+        width: 100%;
+      }
+
+      /* ── DOBRA 4 ── */
+      .dobra04 {
+        padding: 44px 0;
+      }
+
+      .dobra04-inner {
+        gap: 27px;
+        align-items: center;
+        text-align: center;
+      }
+
+      .dobra04-title {
+        font-size: 24px;
+        line-height: 28px;
+        letter-spacing: -1.2px;
+      }
+
+      .dobra04-subtitle {
+        font-size: 22px;
+        line-height: 28px;
+        letter-spacing: -1.1px;
+      }
+
+      .dobra04-cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: nowrap;
+      }
+
+      .card-white {
+        flex: none;
+        width: 100%;
+        max-width: 310px;
+        min-height: auto;
+        gap: 28px;
+      }
+
+      .card-title {
+        font-size: 22px;
+        line-height: 26px;
+      }
+
+      .card-body {
+        font-size: 20px;
+        line-height: 24px;
+      }
+
+      .card-icon {
+        width: 62px;
+        height: 62px;
+        align-self: center;
+      }
+
+      .card-icon-tall {
+        width: 68px;
+        height: 72px;
+        align-self: center;
+      }
+
+      .dobra04-tagline {
+        font-size: 24px;
+        line-height: 28px;
+      }
+
+      /* ── DOBRA 5 ── */
+      .dobra05 {
+        padding: 44px 0;
+      }
+
+      .dobra05-inner {
+        justify-content: center;
+      }
+
+      .dobra05-img {
+        display: none;
+      }
+
+      .dobra05-content {
+        width: 100%;
+      }
+
+      .dobra05-title {
+        font-size: 24px;
+        line-height: 28px;
+        text-align: center;
+        letter-spacing: -1.2px;
+      }
+
+      .dobra05-intro {
+        font-size: 22px;
+        line-height: 28px;
+        text-align: center;
+        letter-spacing: -1.1px;
+      }
+
+      .dobra05-bullets {
+        gap: 18px;
+      }
+
+      .bullet-label {
+        font-size: 22px;
+        line-height: 26px;
+        letter-spacing: -1.1px;
+      }
+
+      .bullet-desc {
+        font-size: 20px;
+        line-height: 26px;
+        letter-spacing: -1px;
+      }
+
+      /* ── DOBRA 6 ── */
+      .dobra06 {
+        padding: 28px 0 44px;
+      }
+
+      .dobra06-inner {}
+
+      .dobra06-main-title {
+        font-size: 24px;
+        line-height: 28px;
+        margin-bottom: 20px;
+        text-align: center;
+      }
+
+      .dobra06-row {
+        flex-direction: column !important;
+        align-items: center;
+        min-height: auto;
+        gap: 0;
+      }
+
+      .dobra06-img-col {
+        flex: none;
+        width: 100%;
+        padding: 0 0 16px;
+        justify-content: center;
+      }
+
+      .dobra06-text-col {
+        flex: none;
+        width: 100%;
+        padding: 0 0 24px;
+        gap: 12px;
+      }
+
+      .dobra06-img-wrap {
+        width: 100%;
+        max-width: 370px;
+        height: 190px;
+      }
+
+      .dobra06-img-wrap2 {
+        width: 100%;
+        max-width: 364px;
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .dobra06-text-title {
+        font-size: 22px;
+        line-height: 27px;
+        letter-spacing: -1.1px;
+        text-align: center;
+      }
+
+      .dobra06-source-label {
+        font-size: 20px;
+        line-height: 24px;
+        text-align: center;
+      }
+
+      .stat-text {
+        font-size: 18px;
+        line-height: 24px;
+        letter-spacing: -0.9px;
+      }
+
+      .stat-icon {
+        width: 19px;
+        height: 19px;
+      }
+
+      .dobra06-btn-row {
+        margin-top: 16px;
+        justify-content: center;
+      }
+
+      /* ── DOBRA 7 ── */
+      .dobra07 {
+        padding: 44px 0;
+      }
+
+      .dobra07-inner {
+        flex-direction: column;
+        gap: 27px;
+        align-items: center;
+      }
+
+      .dobra07-img-col {
+        padding: 0;
+        flex: none;
+        width: 100%;
+        justify-content: center;
+      }
+
+      .dobra07-text-col {
+        min-height: auto;
+        padding: 0;
+        flex: none;
+        width: 100%;
+        gap: 22px;
+      }
+
+      .dobra07-top {
+        gap: 14px;
+      }
+
+      .dobra07-title {
+        font-size: 24px;
+        line-height: 28px;
+        letter-spacing: -1.2px;
+        text-align: center;
+      }
+
+      .dobra07-subtitle {
+        font-size: 22px;
+        line-height: 28px;
+        letter-spacing: -1.1px;
+        text-align: center;
+      }
+
+      .dobra07-bullets {
+        gap: 11px;
+      }
+
+      .dobra07-img-wrap {
+        width: 100%;
+        max-width: 305px;
+        height: 346px;
+        margin: 0 auto;
+      }
+
+      .dobra07-note {
+        font-size: 20px;
+        line-height: 26px;
+        letter-spacing: -1px;
+        text-align: center;
+      }
+
+      /* Mobile order (Figma): título+subtítulo → bullets → note → FOTO → btn */
+      .dobra07-text-col {
+        display: contents;
+      }
+
+      .dobra07-top {
+        display: contents;
+      }
+
+      .dobra07-title-block {
+        order: 1;
+        width: 100%;
+      }
+
+      .dobra07-bullets {
+        order: 2;
+      }
+
+      .dobra07-note {
+        order: 3;
+        width: 100%;
+      }
+
+      .dobra07-img-col {
+        order: 4;
+      }
+
+      .dobra07-text-col .btn-red {
+        order: 5;
+        width: 100%;
+      }
+
+      /* ── DOBRA 8 ── */
+      .dobra08 {
+        padding: 44px 0;
+      }
+
+      .dobra08-inner {
+        gap: 30px;
+        align-items: center;
+        text-align: center;
+      }
+
+      .dobra08-title {
+        font-size: 24px;
+        line-height: 28px;
+        letter-spacing: -1.2px;
+      }
+
+      .dobra08-subtitle {
+        font-size: 22px;
+        line-height: 28px;
+        letter-spacing: -1.1px;
+      }
+
+      .dobra08-cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: nowrap;
+      }
+
+      .dobra08-tagline {
+        font-size: 24px;
+        line-height: 28px;
+        letter-spacing: -1.2px;
+        text-align: center;
+      }
+
+      /* ── DOBRA 9 ── */
+      .dobra09 {
+        padding: 44px 0;
+      }
+
+      .dobra09-inner {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+      }
+
+      .dobra09-text-col {
+        display: contents;
+      }
+
+      .dobra09-img-col {
+        display: contents;
+      }
+
+      /* Mobile order (Figma): title-block → note → press → LOJA → btn */
+      .dobra09-title-block {
+        order: 1;
+        width: 100%;
+        gap: 16px;
+      }
+
+      .dobra09-title {
+        font-size: 24px;
+        line-height: 28px;
+        letter-spacing: -1.2px;
+        text-align: center;
+      }
+
+      .dobra09-body {
+        font-size: 22px;
+        line-height: 28px;
+        letter-spacing: -1.1px;
+        text-align: center;
+      }
+
+      .dobra09-note {
+        order: 2;
+        font-size: 22px;
+        line-height: 28px;
+        letter-spacing: -1.1px;
+        text-align: center;
+        width: 100%;
+      }
+
+      .dobra09-press-img {
+        order: 3;
+        width: 195px;
+        height: 104px;
+        margin: 0 auto;
+      }
+
+      .dobra09-img-wrap {
+        order: 4;
+        width: 100%;
+        max-width: 384px;
+        height: 480px;
+        margin: 0 auto;
+      }
+
+      .btn-white-outline {
+        order: 5;
+        height: 48px;
+        margin: 0 auto;
+      }
+
+      .btn-white-outline-text {
+        font-size: 22px;
+      }
+
+      /* ── DOBRA 10 ── */
+      .dobra10 {
+        padding: 36px 0;
+      }
+
+      .dobra10-inner {
+        gap: 28px;
+        align-items: center;
+      }
+
+      .dobra10-headline {
+        font-size: 22px;
+        line-height: 27px;
+        letter-spacing: -1.1px;
+        text-align: center;
+      }
+
+      .dobra10-features {
+        align-items: center;
+        width: 100%;
+      }
+
+      .dobra10-row {
+        flex-direction: column;
+        width: fit-content;
+        max-width: 100%;
+        flex-wrap: nowrap;
+        gap: 0;
+        margin: 0 auto;
+      }
+
+      .dobra10-item {
+        width: fit-content;
+        margin-bottom: 16px;
+      }
+
+      .dobra10-item-text {
+        font-size: 22px;
+        line-height: 26px;
+        letter-spacing: -1.1px;
+      }
+
+      .dobra10-icon {
+        width: 26px;
+        height: 26px;
+      }
+
+      /* ── DOBRA 11 – FORM ── */
+      .dobra11 {
+        padding: 44px 0;
+      }
+
+      .dobra11-inner {
+        gap: 32px;
+        align-items: center;
+        text-align: center;
+      }
+
+      .dobra11-main-title {
+        font-size: 34px;
+        line-height: 38px;
+        letter-spacing: -1.7px;
+      }
+
+      .dobra11-sub-title {
+        font-size: 22px;
+        line-height: 30px;
+        letter-spacing: 0.22px;
+      }
+
+      .form-card {
+        padding: 36px 24px;
+      }
+
+      .form-label {
+        font-size: 20px;
+      }
+
+      .radio-label {
+        font-size: 20px;
+      }
+
+      .btn-submit-text {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page-wrap">
+
+    <!-- ══════════════════════════════════════════
+       DOBRA 01 – HERO
+  ══════════════════════════════════════════ -->
+    <section class="dobra01">
+      <div class="dobra01-inner">
+        <!-- Logo mobile -->
+        <img class="mobile-logo" src="LOGO DUTY - NORMAL.png" alt="DUTY" />
+        <!-- Title block -->
+        <div class="dobra01-titulo">
+          <div class="dobra01-headline">
+            Invista em uma franquia<br>
+            óptica autoral, com<br class="m-br">
+            marca <br class="d-br">forte, mercado<br class="m-br">
+            recorrente <br class="d-br">e alto<br class="m-br">
+            potencial de lucro
+          </div>
+          <div class="dobra01-sub">
+            <span class="red-bold">Entre em um dos setores mais<br class="m-br">
+              estáveis do varejo brasileiro.</span><br>
+            A <span class="bold-white">DUTY</span> une design exclusivo, preço
+            justo e uma operação estruturada para
+            quem quer empreender mesmo sem
+            experiência no ramo óptico.
+          </div>
+        </div>
+
+        <!-- Feature boxes -->
+        <div class="dobra01-boxes">
+          <div class="feature-box">
+            <div class="feature-box-text">Produtos de alta<br>demanda</div>
+          </div>
+          <div class="feature-box">
+            <div class="feature-box-text">Estoque<br>não perecível</div>
+          </div>
+          <div class="feature-box">
+            <div class="feature-box-text">Marca<br>consolidada</div>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <a href="#formulario" class="btn-red">
+          <span class="btn-red-text">Solicite a apresentação completa,<br class="m-br"> sem compromisso</span>
+          <img class="btn-icon" src="imagens/btn-icon-seta.png"
+            alt="seta" />
+        </a>
+      </div>
+    </section>
+
+    <!-- Blue separator bar -->
+    <div class="bar-blue-10"></div>
+
+    <!-- ══════════════════════════════════════════
+       DOBRA 2 – White headline
+  ══════════════════════════════════════════ -->
+    <section class="dobra02">
+      <div class="dobra02-inner">
+        <p class="dobra02-headline">
+          Seja franqueado de uma rede óptica fundada no Paraná,<br>
+          em 2017, que acaba de receber Carlos Wizard como sócio<br class="d-br">
+          e mira 1.000 unidades no Brasil
+          nos próximos cinco anos.
+        </p>
+      </div>
+    </section>
+
+    <!-- Blue separator bar -->
+    <div class="bar-blue-10"></div>
+
+    <!-- ══════════════════════════════════════════
+       DOBRA 2.5 – Red gradient, market stats
+  ══════════════════════════════════════════ -->
+    <section class="dobra025">
+      <div class="dobra025-inner">
+        <div class="dobra025-title-block">
+          <p class="dobra025-title">Por que o mercado óptico<br class="m-br"> é um dos mais seguros do varejo?</p>
+          <div class="dobra025-body">
+            Muitos negócios quebram por depender de modismo, sazonalidade<br class="d-br">
+            ou produtos perecíveis. A DUTY nasce em um setor essencial, recorrente<br class="d-br">
+            e com demanda reprimida no Brasil.
+          </div>
+        </div>
+
+        <!-- Market stats chart image -->
+        <div style="display:flex; justify-content:center; width:100%;">
+          <img class="dobra025-chart" src="imagens/dobra025-chart.png"
+            alt="Gráfico mercado óptico" />
+        </div>
+
+        <p class="dobra025-bottom-text">
+          Você não depende de "tendências".<br>
+          Você atua em um mercado que
+          cresce todos os anos.
+        </p>
+
+        <a href="#formulario" class="btn-blue">
+          <span class="btn-blue-text">Quero entender o modelo <strong>DUTY</strong></span>
+          <img class="btn-icon" src="imagens/btn-icon-seta.png"
+            alt="seta" />
+        </a>
+      </div>
+    </section>
+
+    <!-- White separator bar -->
+    <div class="bar-white-20"></div>
+
+    <!-- ══════════════════════════════════════════
+       DOBRA 3 – Blue/navy, Carlos Wizard
+  ══════════════════════════════════════════ -->
+    <section class="dobra03" id="carlos-wizard">
+      <div class="dobra03-inner">
+        <div class="dobra03-row">
+          <!-- Left text -->
+          <div class="dobra03-left">
+            <div class="dobra03-headline">
+              Um negócio que chamou a atenção<br class="d-br">
+              do maior nome do franchising
+            </div>
+            <div class="dobra03-body">
+              <span class="red-bold">A DUTY não é apenas mais uma ótica.</span><br>
+              É uma marca que atraiu <span class="bold">Carlos Wizard</span>, referência
+              absoluta em franquias no Brasil, como sócio investidor.
+            </div>
+            <div class="dobra03-bullets">
+              <div class="bullet-row">
+                <img class="bullet-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="bullet-text">Fundada em 2017, em Londrina (PR)</p>
+              </div>
+              <div class="bullet-row">
+                <img class="bullet-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="bullet-text">Cinco lojas próprias no Paraná</p>
+              </div>
+              <div class="bullet-row top">
+                <img class="bullet-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="bullet-text">Entrada de Carlos Wizard como sócio pessoa física</p>
+              </div>
+              <div class="bullet-row">
+                <img class="bullet-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="bullet-text">Plano de expansão para 1.000 unidades em 5 anos</p>
+              </div>
+            </div>
+            <div class="dobra03-quote">
+              "Durante a minha trajetória, conheci muitos negócios.<br class="d-br">
+              Mas poucos com<br class="m-br">
+              tanta alma, propósito e potencial<br class="d-br">
+              quanto a DUTY."
+              <br class="m-br">— Carlos Wizard
+            </div>
+          </div>
+          <!-- Right image -->
+          <div class="dobra03-right">
+            <div class="dobra03-img-wrap">
+              <img src="imagens/carlos-wizard.png" alt="Carlos Wizard" />
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="dobra03-btn-row">
+          <a href="#formulario" class="btn-blue">
+            <span class="btn-blue-text">Solicite a apresentação completa,<br class="m-br"> sem compromisso</span>
+            <img class="btn-icon" src="imagens/btn-icon-seta.png"
+              alt="seta" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+       DOBRA 4 – Black, 4 feature cards
+  ══════════════════════════════════════════ -->
+    <section class="dobra04" id="como-funciona">
+      <div class="dobra04-inner">
+        <div class="dobra04-title-block">
+          <p class="dobra04-title">Como funciona a franquia DUTY na prática</p>
+          <p class="dobra04-subtitle">É um modelo de varejo óptico moderno, autoral e replicável:</p>
+        </div>
+
+        <div class="dobra04-cards">
+          <!-- Card 1 -->
+          <div class="card-white">
+            <img class="card-icon" src="imagens/icon-card-1.png" alt="Loja" />
+            <div class="card-text-block">
+              <p class="card-title">Loja física com identidade própria</p>
+              <p class="card-body">Ambiente jovem, moderno, sensorial e acolhedor.</p>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="card-white">
+            <img class="card-icon-tall" src="imagens/icon-card-2.png" alt="Produtos" />
+            <div class="card-text-block">
+              <p class="card-title">Produtos exclusivos</p>
+              <p class="card-body">Armações autorais DUTY e linha própria de lentes de alta performance.</p>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="card-white">
+            <img class="card-icon" src="imagens/icon-card-3.png" alt="Atendimento" />
+            <div class="card-text-block">
+              <p class="card-title">Atendimento técnico e descomplicado</p>
+              <p class="card-body">Experiência focada em confiança, estilo e saúde visual.</p>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="card-white">
+            <img class="card-icon" src="imagens/icon-card-4.png" alt="Margem" />
+            <div class="card-text-block">
+              <p class="card-title">Margem elevada</p>
+              <p class="card-body">Markup de até 900% em produtos e lucro líquido acima de 20%.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="dobra04-tagline">
+          Simples de operar, forte em marca<br>
+          e orientado a resultado.
+        </div>
+
+        <a href="#formulario" class="btn-red-narrow btn-red" style="width:458px;">
+          <span class="btn-red-text">Saiba mais sobre o modelo de franquia</span>
+          <img class="btn-icon" src="imagens/btn-icon-seta.png"
+            alt="seta" />
+        </a>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+       DOBRA 5 – White, why invest bullets
+  ══════════════════════════════════════════ -->
+    <section class="dobra05" id="por-que-investir">
+      <div class="dobra05-inner">
+        <div class="dobra05-img">
+          <img src="imagens/background-branco-v2.png" alt="" />
+        </div>
+        <div class="dobra05-content">
+          <p class="dobra05-title">Por que investir na DUTY?</p>
+          <div class="dobra05-intro">
+            <span class="red-bold">Não é só abrir uma ótica.</span><br>
+            É entrar em um mercado bilionário<br class="m-br">
+            com uma marca diferenciada.
+          </div>
+          <div class="dobra05-bullets">
+            <!-- Bullet 1 -->
+            <div class="bullet-group">
+              <div class="bullet-row">
+                <img class="bullet-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="bullet-label">Lucro líquido acima de 20%</p>
+              </div>
+              <p class="bullet-desc">Um dos maiores do setor óptico.</p>
+            </div>
+            <!-- Bullet 2 -->
+            <div class="bullet-group">
+              <div class="bullet-row">
+                <img class="bullet-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="bullet-label">Markup de até 900%</p>
+              </div>
+              <p class="bullet-desc">Transforme baixo custo em alto retorno.</p>
+            </div>
+            <!-- Bullet 3 -->
+            <div class="bullet-group">
+              <div class="bullet-row">
+                <img class="bullet-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="bullet-label">Produto autoral e exclusivo</p>
+              </div>
+              <div class="bullet-desc">
+                Design próprio, identidade forte e menos<br>
+                concorrência direta.
+              </div>
+            </div>
+            <!-- Bullet 4 -->
+            <div class="bullet-group">
+              <div class="bullet-row">
+                <img class="bullet-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="bullet-label">Marca jovem, ousada e moderna</p>
+              </div>
+              <p class="bullet-desc">Conecta com o consumidor atual.</p>
+            </div>
+            <!-- Bullet 5 -->
+            <div class="bullet-group">
+              <div class="bullet-row">
+                <img class="bullet-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="bullet-label">Retorno estimado em 15 meses</p>
+              </div>
+              <p class="bullet-desc">Modelo com previsibilidade financeira.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Red separator bar -->
+    <div class="bar-red-20"></div>
+
+    <!-- ══════════════════════════════════════════
+       DOBRA 6 – White, market data + images
+  ══════════════════════════════════════════ -->
+    <section class="dobra06" id="mercado-optico">
+      <div class="dobra06-inner">
+        <p class="dobra06-main-title">
+          Um mercado grande, estável<br>
+          e com demanda reprimida
+        </p>
+
+        <!-- Row 1: image left, text right -->
+        <div class="dobra06-row">
+          <div class="dobra06-img-col">
+            <div class="dobra06-img-wrap">
+              <img src="imagens/otica.png" alt="Ótica" />
+            </div>
+          </div>
+          <div class="dobra06-text-col">
+            <div class="dobra06-text-title">
+              O mercado óptico brasileiro movimenta<br>
+              mais de R$ 30 bilhões por ano.
+            </div>
+            <p class="dobra06-source-label">Segundo a Abióptica:</p>
+            <div class="dobra06-stat-group">
+              <div class="stat-item">
+                <img class="stat-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="stat-text">105 milhões de brasileiros têm alguma síndrome ocular</p>
+              </div>
+              <div class="stat-item">
+                <img class="stat-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="stat-text">Apenas 36 milhões utilizam óculos</p>
+              </div>
+              <div class="stat-item">
+                <img class="stat-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="stat-text">68% da população precisa de lentes de correção</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: text left, image right -->
+        <div class="dobra06-row" style="flex-direction:row-reverse;">
+          <div class="dobra06-img-col" style="justify-content:center; align-items:center;">
+            <div class="dobra06-img-wrap2">
+              <img src="imagens/dados-duty.png" alt="Dados DUTY" />
+            </div>
+          </div>
+          <div class="dobra06-text-col">
+            <div class="dobra06-text-title">
+              Isso significa demanda crescente<br>
+              e contínua para produtos ópticos.
+            </div>
+            <p class="dobra06-source-label">Indicadores divulgados pela DUTY:</p>
+            <div class="dobra06-stat-group">
+              <div class="stat-item">
+                <img class="stat-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <div class="stat-text">
+                  Faturamento potencial anual:<br>
+                  até R$ 1,5 milhão por loja
+                </div>
+              </div>
+              <div class="stat-item">
+                <img class="stat-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="stat-text">Lucro líquido acima de 20%</p>
+              </div>
+              <div class="stat-item">
+                <img class="stat-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="stat-text">Retorno médio: 15 meses</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dobra06-btn-row">
+          <a href="#formulario" class="btn-red" style="width:391px;">
+            <span class="btn-red-text">Entenda os números do negócio</span>
+            <img class="btn-icon" src="imagens/btn-icon-seta.png"
+              alt="seta" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+       DOBRA 7 – Dark, support structure
+  ══════════════════════════════════════════ -->
+    <section class="dobra07" id="suporte">
+      <div class="dobra07-inner">
+        <!-- Image left -->
+        <div class="dobra07-img-col">
+          <div class="dobra07-img-wrap">
+            <img src="imagens/franqueado-duty.png" alt="Franqueado DUTY" />
+          </div>
+        </div>
+        <!-- Text right -->
+        <div class="dobra07-text-col">
+          <div class="dobra07-top">
+            <div class="dobra07-title-block">
+              <p class="dobra07-title">Você não abre uma loja sozinho</p>
+              <div class="dobra07-subtitle">
+                Ao se tornar franqueado DUTY, você entra<br class="d-br">
+                em uma rede estruturada, com:
+              </div>
+            </div>
+            <div class="dobra07-bullets">
+              <div class="bullet-row">
+                <img class="bullet-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="bullet-text">Suporte completo na implantação</p>
+              </div>
+              <div class="bullet-row">
+                <img class="bullet-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="bullet-text">Padronização de marca e operação</p>
+              </div>
+              <div class="bullet-row">
+                <img class="bullet-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="bullet-text">Curadoria de produtos exclusivos</p>
+              </div>
+              <div class="bullet-row">
+                <img class="bullet-icon" src="imagens/bullet-icon.png"
+                  alt="check" />
+                <p class="bullet-text">Posicionamento claro e diferenciado no mercado</p>
+              </div>
+            </div>
+            <div class="dobra07-note">
+              Aqui, você compra um <span class="bold">sistema de negócio,</span><br>
+              não apenas uma marca.
+            </div>
+          </div>
+          <a href="#formulario" class="btn-red" style="width:336px;">
+            <span class="btn-red-text">Saiba mais sobre o modelo</span>
+            <img class="btn-icon" src="imagens/btn-icon-seta.png"
+              alt="seta" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+       DOBRA 8 – Dark, 3 product cards
+  ══════════════════════════════════════════ -->
+    <section class="dobra08">
+      <div class="dobra08-inner">
+        <div class="dobra08-title-block">
+          <p class="dobra08-title">Um modelo autoral, difícil<br class="m-br"> de copiar</p>
+          <p class="dobra08-subtitle">A DUTY se diferencia por um ecossistema próprio:</p>
+        </div>
+
+        <div class="dobra08-cards">
+          <!-- Card 1 -->
+          <div class="card-white">
+            <img class="card-icon" src="imagens/card-icon-5.png"
+              alt="Armações" />
+            <div class="card-text-block">
+              <p class="card-title">Armações autorais DUTY</p>
+              <p class="card-body">Design exclusivo, criado pela própria marca.</p>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="card-white">
+            <img class="card-icon-tall" src="imagens/card-icon-6.png"
+              alt="DUTY Lens" />
+            <div class="card-text-block">
+              <p class="card-title">DUTY Lens</p>
+              <p class="card-body">Linha própria de lentes, com tecnologia americana e fabricação nacional.</p>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="card-white">
+            <img class="card-icon" src="imagens/card-icon-7.png"
+              alt="Alta performance" />
+            <div class="card-text-block">
+              <p class="card-title">Produtos de alta performance</p>
+              <p class="card-body">Como a lente Air Force, desenvolvida para consumidores exigentes.</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="dobra08-tagline">Isso cria identidade, margem<br class="m-br"> e fidelização.</p>
+
+        <a href="#formulario" class="btn-red" style="width:391px;">
+          <span class="btn-red-text">Conheça o ecossistema DUTY</span>
+          <img class="btn-icon" src="imagens/btn-icon-seta.png"
+            alt="seta" />
+        </a>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+       DOBRA 9 – Red gradient, press coverage
+  ══════════════════════════════════════════ -->
+    <section class="dobra09">
+      <div class="dobra09-inner">
+        <!-- Left text -->
+        <div class="dobra09-text-col">
+          <div class="dobra09-title-block">
+            <div class="dobra09-title">
+              Uma marca que já ganhou<br class="m-br">
+              destaque<br class="d-br">
+              nacional
+            </div>
+            <div class="dobra09-body">
+              A DUTY já aparece em veículos como Pequenas<br>
+              Empresas &amp; Grandes Negócios, reforçando sua<br>
+              credibilidade e potencial de crescimento.
+            </div>
+          </div>
+          <div class="dobra09-note">
+            Empreendedores que buscam diferenciação<br>
+            encontram na DUTY um modelo moderno,<br>
+            autoral e alinhado com o novo consumidor óptico.
+          </div>
+          <!-- Press logo image -->
+          <div class="dobra09-press-img">
+            <img src="imagens/dobra-img.png"
+              alt="Pequenas Empresas Grandes Negócios" />
+          </div>
+          <!-- CTA button white outline -->
+          <a href="#formulario" class="btn-white-outline">
+            <span class="btn-white-outline-text">Quero ser um franqueado DUTY</span>
+            <img class="btn-icon" src="imagens/btn-icon-seta.png"
+              alt="seta" />
+          </a>
+        </div>
+        <!-- Right image -->
+        <div class="dobra09-img-col">
+          <div class="dobra09-img-wrap">
+            <img src="imagens/duty-store.png" alt="DUTY store" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+       DOBRA 10 – White, closing summary
+  ══════════════════════════════════════════ -->
+    <section class="dobra10">
+      <div class="dobra10-inner">
+        <p class="dobra10-headline">
+          O mercado está crescendo.<br class="m-br">
+          As melhores regiões são limitadas.
+        </p>
+        <div class="dobra10-features">
+          <div class="dobra10-row">
+            <div class="dobra10-item">
+              <img class="dobra10-icon" src="imagens/bullet-icon.png"
+                alt="check" />
+              <div class="dobra10-item-text">um setor essencial<br>e recorrente</div>
+            </div>
+            <div class="dobra10-item">
+              <img class="dobra10-icon" src="imagens/bullet-icon.png"
+                alt="check" />
+              <div class="dobra10-item-text">alto potencial<br>de lucro</div>
+            </div>
+          </div>
+          <div class="dobra10-row">
+            <div class="dobra10-item">
+              <img class="dobra10-icon" src="imagens/bullet-icon.png"
+                alt="check" />
+              <div class="dobra10-item-text">marca autoral<br>e diferenciada</div>
+            </div>
+            <div class="dobra10-item">
+              <img class="dobra10-icon" src="imagens/bullet-icon.png"
+                alt="check" />
+              <div class="dobra10-item-text">suporte e visão<br>de longo prazo</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+       DOBRA 11 – Light grey, lead form
+  ══════════════════════════════════════════ -->
+    <section class="dobra11" id="formulario">
+      <div class="dobra11-inner">
+        <div class="dobra11-title-block">
+          <p class="dobra11-main-title">Essa Franquia foi feita para você.</p>
+          <p class="dobra11-sub-title">Preencha o formulário e receba a apresentação completa</p>
+        </div>
+
+        <div class="form-card">
+          <form method="POST" action="https://maximuss.activehosted.com/proc.php" id="_form_8_"
+            class="_form _form_8 _inline-form  _dark" novalidate data-styles-version="5">
+            <input type="hidden" name="u" value="8" />
+            <input type="hidden" name="f" value="8" />
+            <input type="hidden" name="s" />
+            <input type="hidden" name="c" value="0" />
+            <input type="hidden" name="m" value="0" />
+            <input type="hidden" name="act" value="sub" />
+            <input type="hidden" name="v" value="2" />
+            <input type="hidden" name="or" value="e2fa98e2-2bb7-4c75-b29d-48fd0bb16a7d" />
+            <div class="_form-content">
+              <div class="_form_element _x55488890 _full_width ">
+                <label for="fullname" class="_form-label">
+                  Nome completo<span class="field-required"> *</span>
+                </label>
+                <div class="_field-wrapper">
+                  <input type="text" id="fullname" name="fullname" placeholder="Digite seu nome" required />
+                </div>
+              </div>
+              <div class="_form_element _x38450609 _full_width ">
+                <label for="email" class="_form-label">
+                  Email<span class="field-required"> *</span>
+                </label>
+                <div class="_field-wrapper">
+                  <input type="text" id="email" name="email" placeholder="Digite seu email" required />
+                </div>
+              </div>
+              <div class="_form_element _x90951377 _full_width ">
+                <label for="phone" class="_form-label">
+                  Telefone<span class="field-required"> *</span>
+                </label>
+                <div class="_field-wrapper">
+                  <input type="tel" id="phone" placeholder="Digite seu telefone" required />
+                </div>
+              </div>
+              <div class="_form_element _x17853312 _full_width ">
+                <label for="field[27]" class="_form-label">Quando você pretende assumir sua franquia?<span
+                    class="field-required">*</span></label>
+                <div class="_field-wrapper">
+                  <select id="field[27]" name="field[27]" required>
+                    <option value="" disabled selected>Selecione uma opção</option>
+                    <option value="Imediatamente">Imediatamente</option>
+                    <option value="Em até 30 dias">Em até 30 dias</option>
+                    <option value="Em até 60 dias">Em até 60 dias</option>
+                    <option value="Em até 90 dias">Em até 90 dias</option>
+                    <option value="Preciso de mais tempo">Preciso de mais tempo</option>
+                  </select>
+                </div>
+              </div>
+              <div class="_form_element _x53901316 _full_width ">
+                <label for="field[7]" class="_form-label">Quanto você tem para investir?<span
+                    class="field-required">*</span></label>
+                <div class="_field-wrapper">
+                  <select id="field[7]" name="field[7]" required>
+                    <option value="" disabled selected>Selecione uma opção</option>
+                    <option value="De R$ 195 a R$ 249 mil">De R$ 195 a R$ 249 mil</option>
+                    <option value="De R$250 a R$349 mil">De R$250 a R$349 mil</option>
+                    <option value="+ de R$350 mil">+ de R$350 mil</option>
+                  </select>
+                </div>
+              </div>
+              <div class="_form_element _x43638082 _full_width ">
+                <input type="hidden" name="field[2]" value="" />
+              </div>
+              <div class="_form_element _x86793552 _full_width ">
+                <input type="hidden" name="field[3]" value="" />
+              </div>
+              <div class="_form_element _x98030150 _full_width ">
+                <input type="hidden" name="field[4]" value="" />
+              </div>
+              <div class="_form_element _x04405574 _full_width ">
+                <input type="hidden" name="field[5]" value="" />
+              </div>
+              <div class="_form_element _x93650582 _full_width ">
+                <input type="hidden" name="field[6]" value="" />
+              </div>
+              <div class="_form_element _full_width">
+                <div class="_field-wrapper">
+                  <label
+                    style="display: flex; align-items: center; gap: 8px; color: #000; font-size: 14px; cursor: pointer; font-family: 'Roboto Condensed', sans-serif;">
+                    <input type="checkbox" name="privacy_policy" required
+                      style="width: 18px; height: 18px; accent-color: #b7181d; border: 1px solid rgba(0,0,0,0.3); border-radius: 4px; cursor: pointer;">
+                    <span>Concordo com os <a href="https://maxymusexp.com/politicas" target="_blank" rel="noopener noreferrer"
+                        style="color: #b7181d; text-decoration: underline; font-weight: 600;">Termos de
+                        Privacidade</a></span>
+                  </label>
+                </div>
+              </div>
+              <div class="_button-wrapper _full_width">
+                <button id="_form_8_submit" class="_submit" type="submit">
+                  Enviar Dados
+                </button>
+              </div>
+              <div class="_clear-element">
+              </div>
+            </div>
+            <div class="_form-thank-you" style="display:none;"></div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </div><!-- /.page-wrap -->
+
+  <script>
+    window.cfields = { "27": "tempo_para_assumir_franquia", "7": "investimento", "2": "utmsource", "3": "utmmedium", "4": "campaignname", "5": "adset", "6": "adname" };
+
+    (function () {
+        var params = new URLSearchParams(window.location.search);
+        var map = {
+            "utm_source":   "field[2]",
+            "utm_medium":   "field[3]",
+            "utm_campaign": "field[4]",
+            "utm_content":  "field[5]",
+            "utm_term":     "field[6]"
+        };
+        Object.keys(map).forEach(function (param) {
+            var val = params.get(param);
+            if (val) {
+                var el = document.querySelector('input[name="' + map[param] + '"]');
+                if (el) el.value = val;
+            }
+        });
+    })();
+
+    window._show_thank_you = function (id, message, trackcmp_url, email) {
+      var form = document.getElementById('_form_' + id + '_'), thank_you = form.querySelector('._form-thank-you');
+      form.querySelector('._form-content').style.display = 'none';
+      thank_you.innerHTML = message;
+      thank_you.style.display = 'block';
+      const vgoAlias = typeof visitorGlobalObjectAlias === 'undefined' ? 'vgo' : visitorGlobalObjectAlias;
+      var visitorObject = window[vgoAlias];
+      if (email && typeof visitorObject !== 'undefined') {
+        visitorObject('setEmail', email);
+        visitorObject('update');
+      } else if (typeof (trackcmp_url) != 'undefined' && trackcmp_url) {
+        _load_script(trackcmp_url);
+      }
+      if (typeof window._form_callback !== 'undefined') window._form_callback(id);
+      thank_you.setAttribute('tabindex', '-1');
+      thank_you.focus();
+    };
+    window._show_unsubscribe = function (id, message, trackcmp_url, email) {
+      var form = document.getElementById('_form_' + id + '_'), unsub = form.querySelector('._form-thank-you');
+      var branding = form.querySelector('._form-branding');
+      if (branding) { branding.style.display = 'none'; }
+      form.querySelector('._form-content').style.display = 'none';
+      unsub.style.display = 'block';
+      form.insertAdjacentHTML('afterend', message);
+      const vgoAlias = typeof visitorGlobalObjectAlias === 'undefined' ? 'vgo' : visitorGlobalObjectAlias;
+      var visitorObject = window[vgoAlias];
+      if (email && typeof visitorObject !== 'undefined') {
+        visitorObject('setEmail', email);
+        visitorObject('update');
+      } else if (typeof (trackcmp_url) != 'undefined' && trackcmp_url) {
+        _load_script(trackcmp_url);
+      }
+      if (typeof window._form_callback !== 'undefined') window._form_callback(id);
+    };
+    window._show_error = function (id, message, html) {
+      var form = document.getElementById('_form_' + id + '_'),
+        err = document.createElement('div'),
+        button = form.querySelector('button[type="submit"]'),
+        old_error = form.querySelector('._form_error');
+      if (old_error) old_error.parentNode.removeChild(old_error);
+      err.innerHTML = message;
+      err.className = '_error-inner _form_error _no_arrow';
+      var wrapper = document.createElement('div');
+      wrapper.className = '_form-inner _show_be_error';
+      wrapper.appendChild(err);
+      button.parentNode.insertBefore(wrapper, button);
+      var submitButton = form.querySelector('[id^="_form"][id$="_submit"]');
+      submitButton.disabled = false;
+      submitButton.classList.remove('processing');
+      if (html) {
+        var div = document.createElement('div');
+        div.className = '_error-html';
+        div.innerHTML = html;
+        err.appendChild(div);
+      }
+    };
+    window._load_script = function (url, callback, isSubmit) {
+      var head = document.querySelector('head'), script = document.createElement('script'), r = false;
+      var submitButton = document.querySelector('#_form_8_submit');
+      script.charset = 'utf-8';
+      script.src = url;
+      if (callback) {
+        script.onload = script.onreadystatechange = function () {
+          if (!r && (!this.readyState || this.readyState == 'complete')) {
+            r = true;
+            callback();
+          }
+        };
+      }
+      script.onerror = function () {
+        if (isSubmit) {
+          if (script.src.length > 10000) {
+            _show_error("8", "Desculpe, seu envio falhou. Deixe suas respostas mais curtas e tente novamente.");
+          } else {
+            _show_error("8", "Desculpe, seu envio falhou. Tente novamente.");
+          }
+          submitButton.disabled = false;
+          submitButton.classList.remove('processing');
+        }
+      }
+      head.appendChild(script);
+    };
+    (function () {
+      var iti;
+      if (window.location.search.search("excludeform") !== -1) return false;
+      var getCookie = function (name) {
+        var match = document.cookie.match(new RegExp('(^|; )' + name + '=([^;]+)'));
+        return match ? match[2] : localStorage.getItem(name);
+      }
+      var setCookie = function (name, value) {
+        var now = new Date();
+        var time = now.getTime();
+        var expireTime = time + 1000 * 60 * 60 * 24 * 365;
+        now.setTime(expireTime);
+        document.cookie = name + '=' + value + '; expires=' + now + ';path=/; Secure; SameSite=Lax;';
+        localStorage.setItem(name, value);
+      }
+      var addEvent = function (element, event, func) {
+        if (element.addEventListener) {
+          element.addEventListener(event, func);
+        } else {
+          var oldFunc = element['on' + event];
+          element['on' + event] = function () {
+            oldFunc.apply(this, arguments);
+            func.apply(this, arguments);
+          };
+        }
+      }
+      var _removed = false;
+      var form_to_submit = document.getElementById('_form_8_');
+      var allInputs = form_to_submit.querySelectorAll('input, select, textarea'), tooltips = [], submitted = false;
+
+      var getUrlParam = function (name) {
+        if (name.toLowerCase() !== 'email') {
+          var params = new URLSearchParams(window.location.search);
+          return params.get(name) || false;
+        }
+        var qString = window.location.search;
+        if (!qString) { return false; }
+        var parameters = qString.substr(1).split('&');
+        for (var i = 0; i < parameters.length; i++) {
+          var parameter = parameters[i].split('=');
+          if (parameter[0].toLowerCase() === 'email') {
+            return parameter[1] === undefined ? true : decodeURIComponent(parameter[1]);
+          }
+        }
+        return false;
+      };
+
+      var acctDateFormat = "%d/%m/%Y";
+      var getNormalizedDate = function (date, acctFormat) {
+        var decodedDate = decodeURIComponent(date);
+        if (acctFormat && acctFormat.match(/(%d|%e).*%m/gi) !== null) {
+          return decodedDate.replace(/(\d{2}).*(\d{2}).*(\d{4})/g, '$3-$2-$1');
+        } else if (Date.parse(decodedDate)) {
+          var dateObj = new Date(decodedDate);
+          var year = dateObj.getFullYear();
+          var month = dateObj.getMonth() + 1;
+          var day = dateObj.getDate();
+          return `${year}-${month < 10 ? `0${month}` : month}-${day < 10 ? `0${day}` : day}`;
+        }
+        return false;
+      };
+
+      var getNormalizedTime = function (time) {
+        var hour, minutes;
+        var decodedTime = decodeURIComponent(time);
+        var timeParts = Array.from(decodedTime.matchAll(/(\d{1,2}):(\d{1,2})\W*([AaPp][Mm])?/gm))[0];
+        if (timeParts[3]) {
+          var isPM = timeParts[3].toLowerCase() === 'pm';
+          if (isPM) {
+            hour = parseInt(timeParts[1]) === 12 ? '12' : `${parseInt(timeParts[1]) + 12}`;
+          } else {
+            hour = parseInt(timeParts[1]) === 12 ? '0' : timeParts[1];
+          }
+        } else {
+          hour = timeParts[1];
+        }
+        var normalizedHour = parseInt(hour) < 10 ? `0${parseInt(hour)}` : hour;
+        var minutes = timeParts[2];
+        return `${normalizedHour}:${minutes}`;
+      };
+
+      for (var i = 0; i < allInputs.length; i++) {
+        var regexStr = "field\\[(\\d+)\\]";
+        var results = new RegExp(regexStr).exec(allInputs[i].name);
+        if (results != undefined) {
+          allInputs[i].dataset.name = allInputs[i].name.match(/\[time\]$/)
+            ? `${window.cfields[results[1]]}_time`
+            : window.cfields[results[1]];
+        } else {
+          allInputs[i].dataset.name = allInputs[i].name;
+        }
+        var fieldVal = getUrlParam(allInputs[i].dataset.name);
+        if (fieldVal) {
+          if (allInputs[i].dataset.autofill === "false") { continue; }
+          if (allInputs[i].type == "radio" || allInputs[i].type == "checkbox") {
+            if (allInputs[i].value == fieldVal) { allInputs[i].checked = true; }
+          } else if (allInputs[i].type == "date") {
+            allInputs[i].value = getNormalizedDate(fieldVal, acctDateFormat);
+          } else if (allInputs[i].type == "time") {
+            allInputs[i].value = getNormalizedTime(fieldVal);
+          } else {
+            allInputs[i].value = fieldVal;
+          }
+        }
+      }
+
+      var remove_tooltips = function () {
+        for (var i = 0; i < tooltips.length; i++) {
+          tooltips[i].tip.parentNode.removeChild(tooltips[i].tip);
+        }
+        tooltips = [];
+      };
+      var remove_tooltip = function (elem) {
+        for (var i = 0; i < tooltips.length; i++) {
+          if (tooltips[i].elem === elem) {
+            tooltips[i].tip.parentNode.removeChild(tooltips[i].tip);
+            tooltips.splice(i, 1);
+            return;
+          }
+        }
+      };
+      var create_tooltip = function (elem, text) {
+        var tooltip = document.createElement('div'),
+          arrow = document.createElement('div'),
+          inner = document.createElement('div'), new_tooltip = {};
+        tooltip.id = `${elem.id}-error`;
+        tooltip.setAttribute('role', 'alert');
+        if (elem.type != 'radio' && (elem.type != 'checkbox' || elem.name === 'sms_consent')) {
+          tooltip.className = '_error';
+          arrow.className = '_error-arrow';
+          inner.className = '_error-inner';
+          inner.innerHTML = text;
+          tooltip.appendChild(arrow);
+          tooltip.appendChild(inner);
+          elem.parentNode.appendChild(tooltip);
+        } else {
+          tooltip.className = '_error-inner _no_arrow';
+          tooltip.innerHTML = text;
+          elem.parentNode.insertBefore(tooltip, elem);
+          new_tooltip.no_arrow = true;
+        }
+        new_tooltip.tip = tooltip;
+        new_tooltip.elem = elem;
+        tooltips.push(new_tooltip);
+        return new_tooltip;
+      };
+      var resize_tooltip = function (tooltip) {
+        var rect = tooltip.elem.getBoundingClientRect();
+        var doc = document.documentElement,
+          scrollPosition = rect.top - ((window.pageYOffset || doc.scrollTop) - (doc.clientTop || 0));
+        if (scrollPosition < 40) {
+          tooltip.tip.className = tooltip.tip.className.replace(/ ?(_above|_below) ?/g, '') + ' _below';
+        } else {
+          tooltip.tip.className = tooltip.tip.className.replace(/ ?(_above|_below) ?/g, '') + ' _above';
+        }
+      };
+      var resize_tooltips = function () {
+        if (_removed) return;
+        for (var i = 0; i < tooltips.length; i++) {
+          if (!tooltips[i].no_arrow) resize_tooltip(tooltips[i]);
+        }
+      };
+      var validate_field = function (elem, remove) {
+        var tooltip = null, value = elem.value, no_error = true;
+        remove ? remove_tooltip(elem) : false;
+        elem.removeAttribute('aria-invalid');
+        elem.removeAttribute('aria-describedby');
+        if (elem.type != 'checkbox') elem.className = elem.className.replace(/ ?_has_error ?/g, '');
+        if (elem.getAttribute('required') !== null) {
+          if (elem.type == 'radio' || (elem.type == 'checkbox' && /any/.test(elem.className))) {
+            var elems = form_to_submit.elements[elem.name];
+            if (!(elems instanceof NodeList || elems instanceof HTMLCollection) || elems.length <= 1) {
+              no_error = elem.checked;
+            } else {
+              no_error = false;
+              for (var i = 0; i < elems.length; i++) {
+                if (elems[i].checked) no_error = true;
+              }
+            }
+            if (!no_error) { tooltip = create_tooltip(elem, "Por favor, selecione uma opção."); }
+          } else if (elem.type == 'checkbox') {
+            var elems = form_to_submit.elements[elem.name], found = false, err = [];
+            no_error = true;
+            for (var i = 0; i < elems.length; i++) {
+              if (elems[i].getAttribute('required') === null) continue;
+              if (!found && elems[i] !== elem) return true;
+              found = true;
+              elems[i].className = elems[i].className.replace(/ ?_has_error ?/g, '');
+              if (!elems[i].checked) {
+                no_error = false;
+                elems[i].className = elems[i].className + ' _has_error';
+                err.push("Marcar %s é necessário".replace("%s", elems[i].value));
+              }
+            }
+            if (!no_error) { tooltip = create_tooltip(elem, err.join('<br/>')); }
+          } else if (elem.tagName == 'SELECT') {
+            var selected = true;
+            if (elem.multiple) {
+              selected = false;
+              for (var i = 0; i < elem.options.length; i++) {
+                if (elem.options[i].selected) { selected = true; break; }
+              }
+            } else {
+              for (var i = 0; i < elem.options.length; i++) {
+                if (elem.options[i].selected && (!elem.options[i].value || (elem.options[i].value.match(/\n/g)))) {
+                  selected = false;
+                }
+              }
+            }
+            if (!selected) {
+              elem.className = elem.className + ' _has_error';
+              no_error = false;
+              tooltip = create_tooltip(elem, "Por favor, selecione uma opção.");
+            }
+          } else if (value === undefined || value === null || value === '') {
+            elem.className = elem.className + ' _has_error';
+            no_error = false;
+            tooltip = create_tooltip(elem, "Este campo é necessário.");
+          }
+        }
+        if (no_error && elem.name == 'email') {
+          if (!value.match(/^[\+_a-z0-9-'&=]+(\.[\+_a-z0-9-']+)*@[a-z0-9-]+(\.[a-z0-9-]+)*(\.[a-z]{2,})$/i)) {
+            elem.className = elem.className + ' _has_error';
+            no_error = false;
+            tooltip = create_tooltip(elem, "Digite um email válido");
+          }
+        }
+        if (no_error && (elem.id == 'phone')) {
+          if (elem.value.trim() && typeof iti != 'undefined' && !iti.isValidNumber()) {
+            elem.className = elem.className + ' _has_error';
+            no_error = false;
+            tooltip = create_tooltip(elem, "Insira um número de telefone válido.");
+          }
+        }
+        if (no_error && /date_field/.test(elem.className)) {
+          if (!value.match(/^\d\d\d\d-\d\d-\d\d$/)) {
+            elem.className = elem.className + ' _has_error';
+            no_error = false;
+            tooltip = create_tooltip(elem, "Digite uma data válida.");
+          }
+        }
+        if (no_error && elem.name === 'sms_consent') {
+          const phoneInput = document.getElementById('phone');
+          const consentRequired = phoneInput.attributes.required || phoneInput.value.length > 0;
+          const showError = (consentRequired || !!elem.attributes.required) && !elem.checked;
+          if (showError) {
+            elem.className = elem.className + ' _has_error';
+            no_error = false;
+            tooltip = create_tooltip(elem, "Marque esta caixa para continuar");
+          } else {
+            elem.className = elem.className.replace(/ ?_has_error ?/g, '');
+          }
+        }
+        tooltip ? resize_tooltip(tooltip) : false;
+        if (!no_error && elem.hasAttribute('id')) {
+          elem.setAttribute('aria-invalid', 'true');
+          elem.setAttribute('aria-describedby', `${elem.id}-error`);
+        }
+        return no_error;
+      };
+      var needs_validate = function (el) {
+        if (el.getAttribute('required') !== null) { return true; }
+        if ((el.name === 'email' || el.id === 'phone' || el.id === 'sms_consent') && el.value !== "") { return true; }
+        return false;
+      };
+      var validate_form = function (e) {
+        var err = form_to_submit.querySelector('._form_error'), no_error = true;
+        if (!submitted) {
+          submitted = true;
+          for (var i = 0, len = allInputs.length; i < len; i++) {
+            var input = allInputs[i];
+            if (needs_validate(input)) {
+              if (input.type == 'text' || input.type == 'number' || input.type == 'time' || input.type == 'tel') {
+                addEvent(input, 'blur', function () { this.value = this.value.trim(); validate_field(this, true); });
+                addEvent(input, 'input', function () { validate_field(this, true); });
+              } else if (input.type == 'radio' || input.type == 'checkbox') {
+                (function (el) {
+                  function getElementsArray(name) {
+                    const value = form_to_submit.elements[name];
+                    if (Array.isArray(value)) { return value; }
+                    return [value];
+                  }
+                  var radios = getElementsArray(el.name);
+                  for (var i = 0; i < radios.length; i++) {
+                    addEvent(radios[i], 'change', function () { validate_field(el, true); });
+                  }
+                })(input);
+              } else if (input.tagName == 'SELECT') {
+                addEvent(input, 'change', function () { validate_field(this, true); });
+              } else if (input.type == 'textarea') {
+                addEvent(input, 'input', function () { validate_field(this, true); });
+              }
+            }
+          }
+        }
+        remove_tooltips();
+        for (var i = 0, len = allInputs.length; i < len; i++) {
+          var elem = allInputs[i];
+          if (needs_validate(elem)) {
+            if (elem.tagName.toLowerCase() !== "select") { elem.value = elem.value.trim(); }
+            validate_field(elem) ? true : no_error = false;
+          }
+        }
+        if (!no_error && e) { e.preventDefault(); }
+        if (!no_error) {
+          const firstFocusableError = form_to_submit.querySelector('._has_error:not([disabled])');
+          if (firstFocusableError && typeof firstFocusableError.focus === 'function') {
+            firstFocusableError.focus();
+          }
+        }
+        resize_tooltips();
+        return no_error;
+      };
+      addEvent(window, 'resize', resize_tooltips);
+      addEvent(window, 'scroll', resize_tooltips);
+      var initializePhoneInput = function (inputPhone) {
+        const style = document.createElement('link');
+        style.rel = 'stylesheet';
+        style.href = 'https://cdn.jsdelivr.net/npm/intl-tel-input@25.2.0/build/css/intlTelInput.css';
+        document.head.appendChild(style);
+
+        window._load_script('https://cdn.jsdelivr.net/npm/intl-tel-input@25.2.0/build/js/intlTelInput.min.js', function () {
+          iti = intlTelInput(inputPhone, {
+            loadUtils: () => import('https://cdn.jsdelivr.net/npm/intl-tel-input@25.2.0/build/js/utils.js'),
+            separateDialCode: true,
+            initialCountry: 'br',
+            autoPlaceholder: 'aggressive',
+            formatOnDisplay: true
+          });
+
+          inputPhone.addEventListener('input', function () {
+            const oldError = document.querySelector('._form_error');
+            if (oldError) oldError.parentNode.removeChild(oldError);
+          });
+        }, false);
+      }
+      var inputPhone = form_to_submit.querySelector("#phone");
+      if (inputPhone) { initializePhoneInput(inputPhone); }
+
+      var _form_serialize = function (form) {
+        var q = [];
+        for (var i = 0; i < form.elements.length; i++) {
+          var el = form.elements[i];
+          if (!el.name || el.disabled || el.type === 'file' || el.type === 'reset' || el.type === 'submit' || el.type === 'button') continue;
+          if (el.type === 'select-multiple') {
+            for (var j = 0; j < el.options.length; j++) {
+              if (el.options[j].selected) q.push(el.name + "=" + encodeURIComponent(el.options[j].value));
+            }
+          } else if ((el.type !== 'checkbox' && el.type !== 'radio') || el.checked) {
+            q.push(el.name + "=" + encodeURIComponent(el.value));
+          }
+        }
+        return q.join("&");
+      };
+
+      var form_submit = function (e) {
+        e.preventDefault();
+        if (validate_form()) {
+          var submitButton = document.querySelector('#_form_8_submit');
+          submitButton.disabled = true;
+          submitButton.classList.add('processing');
+          var serialized = _form_serialize(form_to_submit);
+          if (typeof iti !== 'undefined' && iti.isValidNumber()) {
+            const fullNumber = iti.getNumber();
+            console.log('Enviando telefone:', fullNumber);
+            serialized += "&phone=" + encodeURIComponent(fullNumber);
+          } else {
+            console.error('Telefone inválido ou iti não inicializado');
+          }
+          console.log('URL final:', 'https://maximuss.activehosted.com/proc.php?' + serialized + '&jsonp=true');
+          _load_script('https://maximuss.activehosted.com/proc.php?' + serialized + '&jsonp=true', null, true);
+        }
+        return false;
+      };
+      addEvent(form_to_submit, 'submit', form_submit);
+    })();
+  </script>
+
+</body>
+
+</html>
