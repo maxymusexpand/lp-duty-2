@@ -3544,6 +3544,329 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     })();
   </script>
 
+<!-- INICIO: Botao WhatsApp -->
+<div id="wpp-widget">
+
+  <!-- Botão flutuante -->
+  <button id="wpp-fab" aria-label="Abrir chat WhatsApp">
+    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M16 3C8.82 3 3 8.82 3 16c0 2.3.61 4.47 1.68 6.35L3 29l6.82-1.64A13 13 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3z" fill="#fff"/>
+      <path d="M21.5 18.9c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.63-.93-2.23-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.09 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z" fill="#25D366"/>
+    </svg>
+  </button>
+
+
+  <!-- Popup -->
+  <div id="wpp-popup" role="dialog" aria-modal="true" aria-labelledby="wpp-popup-title">
+    <div id="wpp-popup-inner">
+
+      <button id="wpp-close" aria-label="Fechar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <div id="wpp-header">
+        <div id="wpp-avatar">
+          <img src="https://maxymusexp.com/Imagens%20-%20Bot%C3%A3o%20Wpp/foto-perfil.jpg" alt="Mariana" />
+        </div>
+        <div>
+          <p id="wpp-popup-title">Mariana</p>
+          <p id="wpp-status"><span id="wpp-dot"></span>Online agora</p>
+        </div>
+      </div>
+
+      <div id="wpp-chat-area"><div id="wpp-bubble">
+        <p>Olá! 👋 Preencha seus dados e te redirecionamos para o WhatsApp.</p>
+      </div></div>
+
+      <form id="wpp-form" novalidate>
+        <div class="wpp-field">
+          <label for="wpp-nome">Nome</label>
+          <input id="wpp-nome" type="text" placeholder="Seu nome completo" autocomplete="name"/>
+          <span class="wpp-error" id="wpp-nome-err">Por favor, informe seu nome.</span>
+        </div>
+        <div class="wpp-field">
+          <label for="wpp-email">E-mail</label>
+          <input id="wpp-email" type="email" placeholder="seu@email.com" autocomplete="email"/>
+          <span class="wpp-error" id="wpp-email-err">Informe um e-mail válido.</span>
+        </div>
+        <div class="wpp-field">
+          <label for="wpp-tel">Telefone</label>
+          <input id="wpp-tel" type="tel" placeholder="(00) 00000-0000" autocomplete="tel"/>
+          <span class="wpp-error" id="wpp-tel-err">Por favor, informe seu telefone.</span>
+        </div>
+        <button type="submit" id="wpp-submit">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.534 5.856L0 24l6.335-1.513A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.006-1.371l-.359-.213-3.722.888.931-3.613-.234-.371A9.818 9.818 0 1 1 12 21.818z"/>
+          </svg>
+          Iniciar conversa
+        </button>
+      </form>
+
+    </div>
+  </div>
+
+</div>
+
+<style>
+/* ---- RESET SCOPED ---- */
+#wpp-widget *, #wpp-widget *::before, #wpp-widget *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* ---- FAB ---- */
+#wpp-fab {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 9998;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #25D366;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,.45);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+#wpp-fab:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37,211,102,.6); }
+#wpp-fab svg { width: 32px; height: 32px; position: relative; z-index: 1; }
+
+
+/* ---- POPUP ---- */
+#wpp-popup {
+  position: fixed;
+  bottom: 102px;
+  right: 28px;
+  z-index: 9999;
+  width: 340px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 12px 48px rgba(0,0,0,.18);
+
+  overflow: hidden;
+  transform: scale(.88) translateY(20px);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform .28s cubic-bezier(.34,1.56,.64,1), opacity .22s ease;
+  transform-origin: bottom right;
+}
+#wpp-popup.wpp-open {
+  transform: scale(1) translateY(0);
+  opacity: 1;
+  pointer-events: all;
+}
+
+#wpp-popup-inner {
+  padding: 0 0 20px;
+  background-image: url('https://maxymusexp.com/Imagens%20-%20Bot%C3%A3o%20Wpp/background-image-wpp.jpg');
+  background-size: 340px auto;
+  background-position: center top;
+}
+
+/* header */
+#wpp-header {
+  background: #128C7E;
+  padding: 20px 20px 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+#wpp-avatar {
+  width: 46px; height: 46px; border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+#wpp-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#wpp-popup-title { color: #fff; font-size: 15px; font-weight: 600; line-height: 1.3; }
+#wpp-status { color: rgba(255,255,255,.8); font-size: 12px; display: flex; align-items: center; gap: 5px; margin-top: 2px; }
+#wpp-dot { width: 7px; height: 7px; border-radius: 50%; background: #a8ffca; display: inline-block; animation: wppBlink 1.8s ease-in-out infinite; }
+@keyframes wppBlink { 0%,100%{opacity:1} 50%{opacity:.35} }
+
+/* close btn */
+#wpp-close {
+  position: absolute; top: 12px; right: 12px;
+  background: rgba(255,255,255,.2); border: none; cursor: pointer;
+  width: 26px; height: 26px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; transition: background .15s;
+}
+#wpp-close:hover { background: rgba(255,255,255,.35); }
+#wpp-close svg { width: 14px; height: 14px; }
+
+/* chat area */
+#wpp-chat-area {
+  padding: 14px 14px 10px;
+}
+
+/* bubble */
+#wpp-bubble {
+  background: #fff;
+  border-radius: 12px 12px 12px 4px;
+  padding: 12px 14px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.12);
+  display: inline-block;
+  max-width: 90%;
+}
+#wpp-bubble p { font-size: 13.5px; color: #1a3c2b; line-height: 1.55; }
+
+/* form */
+#wpp-form { padding: 16px 16px 0; display: flex; flex-direction: column; gap: 12px; }
+
+.wpp-field { display: flex; flex-direction: column; gap: 4px; }
+.wpp-field label { font-size: 11.5px; font-weight: 600; color: #555; letter-spacing: .03em; text-transform: uppercase; }
+#wpp-widget .wpp-field input {
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 14px 13px 14px 16px;
+  min-height: 40px;
+  font-size: 14px;
+  color: #1a202c;
+  background: rgba(255,255,255,0.92);
+  outline: none;
+  transition: border-color .18s, box-shadow .18s;
+}
+.wpp-field input:focus {
+  border-color: #25D366;
+  box-shadow: 0 0 0 3px rgba(37,211,102,.12);
+  background: #fff;
+}
+.wpp-field input.wpp-invalid { border-color: #f87171; box-shadow: 0 0 0 3px rgba(248,113,113,.1); }
+.wpp-error { font-size: 11.5px; color: #ef4444; display: none; }
+.wpp-error.wpp-show { display: block; }
+
+/* submit */
+#wpp-submit {
+  margin-top: 4px;
+  background: #25D366;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 13px;
+  font-size: 14.5px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  letter-spacing: .01em;
+  transition: opacity .2s, transform .15s;
+  box-shadow: 0 4px 14px rgba(37,211,102,.35);
+}
+#wpp-submit:hover { opacity: .92; transform: translateY(-1px); }
+#wpp-submit:active { transform: translateY(0); }
+
+@media (max-width: 400px) {
+  #wpp-popup { width: calc(100vw - 32px); right: 16px; bottom: 96px; }
+  #wpp-fab { right: 16px; bottom: 20px; }
+}
+</style>
+
+<script>
+(function () {
+
+  /* ============================================================
+     CONFIGURAÇÃO — edite aqui
+     ============================================================ */
+  var WPP_CONFIG = {
+    numero:      '554391601330',          // Número com DDI+DDD, sem símbolos
+    mensagem:    'Olá! Me chamo {nome} e gostaria de mais informações sobre a franquia Duty.', // {nome} será substituído
+    webhookUrl:  'https://webhook.vps.maxymusexp.com/webhook/webhook-btn-wpp', // URL do webhook n8n
+    webhookAtivo: true                     // false = desabilita o envio ao n8n
+  };
+  /* ============================================================ */
+
+  var fab     = document.getElementById('wpp-fab');
+  var popup   = document.getElementById('wpp-popup');
+  var btnClose = document.getElementById('wpp-close');
+  var form    = document.getElementById('wpp-form');
+
+  function togglePopup() {
+    popup.classList.toggle('wpp-open');
+    if (popup.classList.contains('wpp-open')) {
+      setTimeout(function(){ document.getElementById('wpp-nome').focus(); }, 300);
+    }
+  }
+
+  fab.addEventListener('click', togglePopup);
+  btnClose.addEventListener('click', togglePopup);
+
+  // Fechar ao clicar fora
+  document.addEventListener('click', function(e) {
+    if (popup.classList.contains('wpp-open') &&
+        !popup.contains(e.target) && !fab.contains(e.target)) {
+      popup.classList.remove('wpp-open');
+    }
+  });
+
+  // Máscara de telefone
+  var telInput = document.getElementById('wpp-tel');
+  telInput.addEventListener('input', function () {
+    var v = this.value.replace(/\D/g, '').substring(0, 11);
+    if (v.length > 6) v = '(' + v.substring(0,2) + ') ' + v.substring(2,7) + '-' + v.substring(7);
+    else if (v.length > 2) v = '(' + v.substring(0,2) + ') ' + v.substring(2);
+    else if (v.length > 0) v = '(' + v;
+    this.value = v;
+  });
+
+  function validarEmail(e) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e); }
+
+  function setError(inputId, errId, show) {
+    var inp = document.getElementById(inputId);
+    var err = document.getElementById(errId);
+    if (show) { inp.classList.add('wpp-invalid'); err.classList.add('wpp-show'); }
+    else { inp.classList.remove('wpp-invalid'); err.classList.remove('wpp-show'); }
+    return !show;
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    var nome  = document.getElementById('wpp-nome').value.trim();
+    var email = document.getElementById('wpp-email').value.trim();
+    var tel   = document.getElementById('wpp-tel').value.trim();
+
+    var ok = true;
+    ok = setError('wpp-nome',  'wpp-nome-err',  nome.length < 2)  && ok;
+    ok = setError('wpp-email', 'wpp-email-err', !validarEmail(email)) && ok;
+    ok = setError('wpp-tel',   'wpp-tel-err',   tel.replace(/\D/g,'').length < 10) && ok;
+
+    if (!ok) return;
+
+    // Dispara webhook n8n (sem bloquear o redirect)
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'wpp_form_submit' });
+
+    if (WPP_CONFIG.webhookAtivo && WPP_CONFIG.webhookUrl.indexOf('seu-n8n') === -1) {
+      fetch(WPP_CONFIG.webhookUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ identificador: 'Duty', nome: nome, email: email, telefone: tel, pagina: window.location.href })
+      }).catch(function(){});
+    }
+
+    // Monta link wa.me e redireciona
+    var msg = WPP_CONFIG.mensagem.replace('{nome}', nome);
+    var url = 'https://wa.me/' + WPP_CONFIG.numero + '?text=' + encodeURIComponent(msg);
+    window.open(url, '_blank');
+
+    popup.classList.remove('wpp-open');
+    form.reset();
+  });
+
+})();
+</script>
+<!-- FIM: Botao WhatsApp -->
+
 </body>
 
 </html>
